@@ -10,9 +10,9 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Press+Start+2P&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; transition: background-color .2s ease, color .2s ease; }
+        body { font-family: 'Nunito Sans', sans-serif; transition: background-color .2s ease, color .2s ease; }
         .jawi-text { font-family: 'Noto Naskh Arabic', 'Amiri', serif; direction: rtl; font-size: 1.6rem; line-height: 1.9; }
         :focus-visible { outline: 3px solid #7968dc; outline-offset: 2px; }
         button:not(:disabled), summary, select { cursor: pointer; }
@@ -50,7 +50,7 @@
         body {
             background: var(--page-bg) !important;
             color: var(--ink);
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: 'Nunito Sans', sans-serif;
         }
         #nav-breadcrumb {
             border: 1px solid rgba(255,255,255,.28);
@@ -82,6 +82,7 @@
             object-fit: contain;
             vertical-align: middle;
         }
+        .airline-logo-icon { width: 2rem; padding: .3rem; }
         .airline-legend-item { display: inline-flex; align-items: center; gap: .45rem; }
         .flight-aircraft-icon { width: 1.15rem; height: 1.15rem; flex: 0 0 auto; color: #a78bfa; }
         .flight-aircraft-display { display: inline-flex; align-items: center; gap: .35rem; font-weight: 500; }
@@ -99,7 +100,7 @@
             font-weight: 800;
         }
         .game-icon-jawi { font: 700 1.8rem/1 'Noto Naskh Arabic', serif; color: #f0abfc; }
-        .game-icon-malaysia { background: linear-gradient(145deg,#8f2945,#38264d); color: #fff; font: 800 .85rem/1 'Space Mono',monospace; }
+        .game-icon-malaysia { background: linear-gradient(145deg,#8f2945,#38264d); color: #fff; font: 800 .85rem/1 'Outfit',sans-serif; }
         #toast-box { position: fixed; left: 50%; bottom: 1.25rem; transform: translateX(-50%); z-index: 90; display: flex; flex-direction: column; gap: .5rem; width: min(92vw, 26rem); pointer-events: none; }
         .toast { pointer-events: auto; padding: .75rem 1rem; border-radius: .75rem; font-size: .875rem; font-weight: 600; box-shadow: 0 8px 24px rgba(0,0,0,.25); background: #342249; color: #fff; }
         .toast.error { background: #8f2945; }
@@ -135,14 +136,13 @@
             overflow-x: hidden;
             background: var(--page-bg) !important;
             color: var(--ink);
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: 'Nunito Sans', sans-serif;
             transition: background-color .25s ease, color .25s ease;
         }
-        h1, h2, h3, h4 { font-family: 'Syne', 'Plus Jakarta Sans', sans-serif; letter-spacing: -.025em; }
-        .font-pixel { font-family: 'Press Start 2P', monospace; font-size: .48rem !important; line-height: 1.65; letter-spacing: .025em; }
-        .font-display { font-family: 'Syne', sans-serif; }
-        .font-mono-arcade { font-family: 'Space Mono', monospace; }
-        .font-body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Outfit', 'Nunito Sans', sans-serif; letter-spacing: -.025em; }
+        .font-pixel { font-family: 'Outfit', 'Nunito Sans', sans-serif; font-size: .58rem !important; line-height: 1.5; letter-spacing: .1em; }
+        .font-display, .font-mono-arcade { font-family: 'Outfit', 'Nunito Sans', sans-serif; }
+        .font-body { font-family: 'Nunito Sans', sans-serif; }
         body > header.sticky {
             background: rgba(24,14,34,.96) !important;
             color: #f5f2fa !important;
@@ -151,7 +151,7 @@
             backdrop-filter: blur(16px);
         }
         body > header.sticky > div { max-width: 88rem; }
-        body > header.sticky h1 { font-family: 'Syne', sans-serif; letter-spacing: -.03em; }
+        body > header.sticky h1 { font-family: 'Outfit', 'Nunito Sans', sans-serif; letter-spacing: -.03em; }
         body > header.sticky button[onclick="openTeacherAdmin()"] {
             background: #fbbf24 !important;
             color: #120e16 !important;
@@ -164,7 +164,7 @@
             background: #221a2c;
             color: #d8c8f2;
             box-shadow: none;
-            font: 700 .64rem/1.35 'Space Mono', monospace;
+            font: 700 .68rem/1.35 'Outfit', 'Nunito Sans', sans-serif;
             letter-spacing: .025em;
         }
         #nav-breadcrumb::before { color: var(--arcade-gold); }
@@ -222,10 +222,20 @@
             border-radius: 999px;
             background: #120e16;
             color: #fbbf24;
-            font: 700 .64rem/1.5 'Space Mono', monospace;
+            font: 700 .68rem/1.5 'Outfit', 'Nunito Sans', sans-serif;
             letter-spacing: .08em;
         }
-        .home-hero h2 { font-family: 'Press Start 2P', monospace; font-size: clamp(1.15rem, 3.2vw, 2.55rem); line-height: 1.65; font-weight: 400; letter-spacing: -.025em; text-wrap: balance; }
+        .home-hero > div > div:first-child > p:first-child {
+            display: inline-flex;
+            padding: .4rem .7rem;
+            border: 1px solid #f1b49c;
+            border-radius: .25rem .75rem .25rem .75rem;
+            background: #fffefa;
+            color: #a9574b !important;
+            font-size: .92rem !important;
+            transform: rotate(-1.5deg);
+        }
+        .home-hero h2 { font-family: 'Outfit', 'Nunito Sans', sans-serif; font-size: clamp(1.15rem, 3.2vw, 2.55rem); line-height: 1.3; font-weight: 800; letter-spacing: -.045em; text-wrap: balance; }
         .home-hero h2 span { color: #fbbf24; }
         .home-hero > div:last-child > p:nth-of-type(2) { color: rgba(255,255,255,.9); }
         .home-hero button { min-height: 3.1rem; border-radius: .85rem; }
@@ -237,7 +247,7 @@
             box-shadow: 0 9px 28px rgba(5,3,10,.28);
         }
         .category-group > summary { border-color: var(--line); padding-bottom: 1rem; }
-        .category-group > summary > span:first-child > span:last-child { font-family: 'Syne', sans-serif; }
+        .category-group > summary > span:first-child > span:last-child { font-family: 'Outfit', 'Nunito Sans', sans-serif; }
         .portal-choice {
             min-height: 15rem;
             padding: clamp(1.25rem, 2vw, 1.75rem);
@@ -251,7 +261,7 @@
             background: #38264d;
             color: #d8c8f2;
         }
-        .portal-choice h3, .portal-choice h4 { font-family: 'Syne', sans-serif; }
+        .portal-choice h3, .portal-choice h4 { font-family: 'Outfit', 'Nunito Sans', sans-serif; }
         @media (hover: hover) {
             .portal-choice:hover {
                 transform: translateY(-4px);
@@ -265,7 +275,7 @@
         #teacher-dashboard > header { border-color: var(--line); }
         #flight-form, #flight-chart-panel > div, #flight-list-panel, #flight-detail,
         #teacher-dashboard .bg-white { background-color: var(--surface); }
-        .flight-tab { font-family: 'Space Mono', monospace; font-size: .72rem; }
+        .flight-tab { font-family: 'Outfit', 'Nunito Sans', sans-serif; font-size: .82rem; }
         .flight-tab[aria-selected="true"] { background: #38264d !important; border-color: #a78bfa !important; color: #e9ddff !important; box-shadow: 0 5px 14px rgba(5,3,10,.3), 0 0 16px rgba(167,139,250,.14); }
         .currency-chip {
             min-height: 2.2rem;
@@ -274,7 +284,7 @@
             border-radius: .7rem;
             background: #221a2c;
             color: #e8def5;
-            font: 700 .7rem/1 'Space Mono', monospace;
+            font: 700 .78rem/1 'Outfit', 'Nunito Sans', sans-serif;
             transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
         }
         .currency-chip[aria-pressed="true"] {
@@ -310,7 +320,7 @@
             align-items: start;
             gap: clamp(1rem, 2.2vw, 1.75rem);
         }
-        #portal-view > .home-hero, #news-category, #other-category { grid-column: 1 / -1; }
+        #portal-view > .home-hero, #other-category { grid-column: 1 / -1; }
         #ask-category { grid-column: 1 / span 8; }
         #games-category { grid-column: 9 / span 4; }
         #ask-category > div > .grid, #games-category > div > .grid { grid-template-columns: minmax(0, 1fr); }
@@ -624,7 +634,7 @@
         }
         button:not(:disabled) { animation: arcade-button-led 5.2s ease-in-out infinite; }
         .home-hero h2 {
-            font-family: 'Syne', 'Plus Jakarta Sans', sans-serif;
+            font-family: 'Outfit', 'Nunito Sans', sans-serif;
             font-size: clamp(2.45rem, 6.2vw, 5rem);
             font-weight: 800;
             line-height: 1.08;
@@ -747,6 +757,41 @@
             border-radius: .75rem;
             background: #1b1423;
         }
+        #flight-option-manager {
+            border: 1px solid #674a81;
+            border-radius: .85rem;
+            background: rgba(27,20,35,.72);
+        }
+        #flight-option-manager > summary { color: #e9ddff; cursor: pointer; font-weight: 700; }
+        #flight-option-manager .flight-option-item {
+            border: 1px solid rgba(133,97,164,.55);
+            border-radius: .7rem;
+            background: rgba(23,16,31,.65);
+            transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+        }
+        #flight-option-manager .flight-option-item:hover {
+            border-color: #fbbf24;
+            box-shadow: 0 5px 16px rgba(251,191,36,.12);
+            transform: translateY(-1px);
+        }
+        .flight-chart-surface {
+            min-height: 19rem;
+            padding: 1rem;
+            border: 1px solid #674a81;
+            border-radius: 1.15rem;
+            background:
+                radial-gradient(ellipse at 12% 0%, rgba(167,139,250,.12), transparent 48%),
+                linear-gradient(145deg, rgba(20,14,29,.92), rgba(32,23,43,.9));
+            box-shadow: inset 0 1px rgba(255,255,255,.035), 0 12px 30px rgba(5,3,10,.2);
+            transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+        }
+        .flight-chart-surface:hover {
+            border-color: #a78bfa;
+            box-shadow: inset 0 1px rgba(255,255,255,.05), 0 16px 36px rgba(5,3,10,.32), 0 0 22px rgba(167,139,250,.1);
+        }
+        @media (max-width: 640px) {
+            .flight-chart-surface { min-height: 17rem; padding: .6rem; }
+        }
         #flight-chart-currency-options .currency-chip[aria-pressed="true"] {
             box-shadow: 0 0 18px rgba(251,191,36,.35);
         }
@@ -756,7 +801,7 @@
             border-radius: .65rem;
             background: #352340;
             color: #ffe295;
-            font: 700 .75rem/1.3 'Plus Jakarta Sans', sans-serif;
+            font: 700 .78rem/1.3 'Nunito Sans', sans-serif;
         }
         #teacher-dashboard > header,
         #flight-form fieldset,
@@ -775,7 +820,7 @@
             border: 1px solid #7956a0 !important;
             background: #291d3a !important;
             color: #dfd0fa !important;
-            font: 800 .95rem/1.2 'Syne', 'Plus Jakarta Sans', sans-serif;
+            font: 800 .95rem/1.2 'Outfit', 'Nunito Sans', sans-serif;
         }
         #teacher-flights-view .flight-tab[data-flight-tab="form"] { border-color: #bd6385 !important; color: #ffbdd0 !important; }
         #teacher-flights-view .flight-tab[data-flight-tab="list"] { border-color: #5998aa !important; color: #a7e7f6 !important; }
@@ -795,7 +840,7 @@
             border-color: #c1f3fc !important;
             color: #123040 !important;
         }
-        #teacher-flights-view .currency-chip { font-family: 'Plus Jakarta Sans', sans-serif; font-size: .85rem; }
+        #teacher-flights-view .currency-chip { font-family: 'Outfit', 'Nunito Sans', sans-serif; font-size: .85rem; }
         #flight-list-panel thead tr { animation: dashboard-table-glow 5s ease-in-out infinite alternate; }
         @keyframes dashboard-table-glow {
             from { background-color: #342448; }
@@ -826,54 +871,6 @@
                 border-color: #fbbf24 !important;
                 box-shadow: 0 0 12px rgba(251,191,36,.18);
             }
-        }
-        .news-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; }
-        .news-controls label { color: #f0abfc; font-weight: 700; }
-        .news-controls select {
-            display: block;
-            min-height: 2.75rem;
-            margin-top: .25rem;
-            padding: .5rem .75rem;
-            border: 1px solid #8561a4;
-            border-radius: .7rem;
-            background: #17101f;
-            color: #fff;
-        }
-        .news-refresh {
-            min-height: 2.75rem;
-            padding: .55rem 1rem;
-            border: 1px solid #fbbf24;
-            border-radius: .7rem;
-            background: #fbbf24;
-            color: #120e16;
-            font-weight: 800;
-        }
-        .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .8rem; }
-        .news-card {
-            display: flex;
-            flex-direction: column;
-            gap: .6rem;
-            min-width: 0;
-            padding: 1rem;
-            border: 1px solid #674a81;
-            border-radius: .9rem;
-            background: #120e16;
-            text-decoration: none;
-            transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
-            animation: flight-panel-enter .45s ease both;
-        }
-        .news-card:nth-child(3n + 2) { border-color: #9c526f; }
-        .news-card:nth-child(3n) { border-color: #4a8298; }
-        .news-card strong { color: #f5f2fa; overflow-wrap: anywhere; }
-        .news-card small { color: #d3c4f1; }
-        .news-card-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem; color: #fbbf24; font-size: .75rem; font-weight: 700; }
-        @media (hover: hover) {
-            a.news-card:hover {
-                transform: translateY(-3px) !important;
-                border-color: #fbbf24;
-                box-shadow: 0 8px 22px rgba(251,191,36,.18) !important;
-            }
-            a.news-card:hover strong { color: #fbbf24; }
         }
         @keyframes arcade-card-glow {
             from { box-shadow: 0 6px 20px rgba(5,3,10,.3), 0 0 0 rgba(251,191,36,0); }
@@ -907,7 +904,7 @@
             border-radius: .4rem;
             background: #120e16;
             color: #fbbf24;
-            font: 700 .7rem/1.4 'Space Mono', monospace;
+            font: 700 .76rem/1.4 'Outfit', 'Nunito Sans', sans-serif;
             white-space: nowrap;
             pointer-events: none;
         }
@@ -926,6 +923,1116 @@
                 transition-duration: .01ms !important;
             }
             html:not(.motion-override) #arcade-car-container { animation: none !important; left: 12px; }
+        }
+        body,
+        body button,
+        body input,
+        body select,
+        body textarea,
+        body code,
+        body pre {
+            font-family: 'Nunito Sans', 'Segoe UI', ui-rounded, sans-serif;
+        }
+        h1, h2, h3, h4,
+        .font-display, .font-mono-arcade, .font-pixel,
+        body > header.sticky h1 {
+            font-family: 'Outfit', 'Nunito Sans', 'Segoe UI', ui-rounded, sans-serif;
+        }
+        button:not(:disabled) {
+            font-family: 'Outfit', 'Nunito Sans', 'Segoe UI', ui-rounded, sans-serif;
+            letter-spacing: .01em;
+        }
+        .font-mono-arcade {
+            font-size: .78rem;
+            font-weight: 800;
+            letter-spacing: .08em;
+        }
+        .font-pixel {
+            font-size: .62rem !important;
+            font-weight: 800;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+        body > header.sticky {
+            background: linear-gradient(105deg, rgba(21,14,30,.98), rgba(43,29,57,.97)) !important;
+            border-bottom-color: rgba(196,181,253,.28);
+        }
+        body > header.sticky h1 {
+            font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+            letter-spacing: -.035em;
+        }
+        body > header.sticky button[onclick="openTeacherAdmin()"] {
+            border-radius: 999px 1rem 999px 1rem;
+            transform: rotate(1.5deg);
+        }
+        body > header.sticky button[onclick="openTeacherAdmin()"]:hover {
+            transform: rotate(0) translateY(-2px);
+        }
+        #nav-breadcrumb {
+            transform: rotate(-1.5deg);
+            border-radius: 999px .75rem 999px .75rem;
+        }
+        .home-hero {
+            position: relative;
+            overflow: hidden;
+            border-radius: 2rem 1rem 2rem 1.15rem;
+            background:
+                radial-gradient(ellipse at 82% 18%, rgba(251,191,36,.12), transparent 30%),
+                radial-gradient(circle at 8% 10%, #30203d 0%, #221a2c 62%, #181123 100%);
+        }
+        .home-hero::before {
+            content: "";
+            position: absolute;
+            width: clamp(15rem, 32vw, 34rem);
+            aspect-ratio: 1;
+            top: -38%;
+            right: 19%;
+            border: 1px solid rgba(220,204,245,.1);
+            border-radius: 47% 53% 58% 42%;
+            transform: rotate(-22deg);
+            pointer-events: none;
+        }
+        .home-hero h2 {
+            font-size: clamp(3.15rem, 8vw, 7.3rem);
+            line-height: .84;
+            font-weight: 800;
+            letter-spacing: -.085em;
+            animation: none;
+        }
+        .home-hero h2 span {
+            display: block;
+            margin: .12em clamp(0rem, 6vw, 4rem) 0 0;
+            text-align: right;
+            transform: rotate(-1.6deg);
+            text-shadow: 0 8px 30px rgba(251,191,36,.15);
+        }
+        .home-hero > div:last-child > p:first-child {
+            border-radius: 999px .65rem 999px .65rem;
+            transform: rotate(-1.2deg);
+        }
+        .home-hero aside {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            padding-right: clamp(3.5rem, 5vw, 4.5rem);
+            border-radius: 1.5rem .8rem 1.5rem .8rem;
+            background: linear-gradient(145deg, rgba(18,14,22,.96), rgba(45,31,57,.95)) !important;
+            transform: rotate(.8deg);
+        }
+        .home-hero aside::before {
+            content: "NUMBERS";
+            position: absolute;
+            z-index: 0;
+            top: 1rem;
+            right: .6rem;
+            color: rgba(232,222,245,.48);
+            font: 800 .6rem/1 'Outfit', sans-serif;
+            letter-spacing: .22em;
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            pointer-events: none;
+        }
+        .home-hero aside::after {
+            content: "012\A 3456\A 789";
+            position: absolute;
+            z-index: 0;
+            top: .4rem;
+            right: 1.65rem;
+            color: rgba(245,242,250,.045);
+            font: 800 clamp(4.5rem, 10vw, 7.6rem)/.72 'Outfit', sans-serif;
+            letter-spacing: -.12em;
+            white-space: pre;
+            pointer-events: none;
+        }
+        .home-hero aside > * {
+            position: relative;
+            z-index: 1;
+        }
+        .home-hero aside > button:nth-of-type(1) {
+            border-radius: 1rem 1rem 1rem .3rem;
+            transform: translateX(-.2rem) rotate(-.8deg);
+        }
+        .home-hero aside > button:nth-of-type(2) {
+            border-radius: 1rem .3rem 1rem 1rem;
+            transform: translateX(.3rem) rotate(.8deg);
+        }
+        .home-hero aside > button:nth-of-type(1):hover,
+        .home-hero aside > button:nth-of-type(2):hover {
+            transform: translateY(-3px) rotate(0);
+        }
+        #portal-view {
+            counter-reset: portal-index;
+        }
+        #portal-view > .category-group {
+            position: relative;
+            counter-increment: portal-index;
+            border-radius: 1.45rem 1.45rem 1.45rem .8rem;
+            background:
+                radial-gradient(ellipse at 100% 0%, rgba(167,139,250,.08), transparent 38%),
+                linear-gradient(145deg, #261c31, #201828);
+        }
+        #portal-view > .category-group::before {
+            content: "/ 0" counter(portal-index);
+            position: absolute;
+            z-index: 2;
+            top: -.72rem;
+            right: clamp(1rem, 3vw, 2rem);
+            padding: .25rem .65rem;
+            border: 1px solid rgba(251,191,36,.4);
+            border-radius: 999px .5rem 999px .5rem;
+            background: #1b1423;
+            color: #fcd34d;
+            font: 800 .65rem/1.2 'Outfit', sans-serif;
+            letter-spacing: .12em;
+            transform: rotate(2deg);
+        }
+        .category-group > summary {
+            padding-right: .25rem;
+        }
+        .portal-choice {
+            border-radius: 1.25rem 1rem 1.25rem .7rem;
+        }
+        .portal-choice h3, .portal-choice h4 {
+            font-family: 'Outfit', 'Nunito Sans', sans-serif;
+            letter-spacing: -.035em;
+        }
+        #teacher-dashboard > header,
+        #teacher-flights-view > div:first-child,
+        #flight-form,
+        #flight-chart-panel > div:first-child,
+        #flight-list-panel,
+        #flight-detail {
+            border-radius: 1.35rem .9rem 1.35rem .9rem;
+        }
+        #teacher-flights-view .flight-tab {
+            font-family: 'Outfit', 'Nunito Sans', sans-serif;
+            letter-spacing: .04em;
+        }
+        #flight-form input, #flight-form select, #flight-form textarea,
+        #fl-route-filter {
+            border-radius: .8rem .8rem .8rem .35rem;
+            font-family: 'Nunito Sans', 'Segoe UI', ui-rounded, sans-serif;
+        }
+        #flight-chart-panel .currency-chip {
+            border-radius: 999px .7rem 999px .7rem;
+            font-family: 'Outfit', 'Nunito Sans', sans-serif;
+        }
+        #flight-option-manager .flight-option-item {
+            border-radius: 1rem .65rem 1rem .65rem;
+        }
+        #teacher-records-view table,
+        #flight-list-panel table {
+            font-family: 'Nunito Sans', 'Segoe UI', ui-rounded, sans-serif;
+        }
+        .toast {
+            border-radius: 1rem .6rem 1rem .6rem;
+            font-family: 'Nunito Sans', 'Segoe UI', ui-rounded, sans-serif;
+        }
+        :root {
+            --page-bg: #fff8eb;
+            --surface: #fffefa;
+            --surface-raised: #fff0c8;
+            --surface-tint: #eaf7ff;
+            --ink: #292e4b;
+            --muted: #626b83;
+            --accent: #ffd34d;
+            --accent-bright: #ff7867;
+            --accent-soft: #dff5f0;
+            --arcade-gold: #f2a928;
+            --arcade-coral: #f56c7e;
+            --line: #ead9c2;
+            color-scheme: light;
+        }
+        html, body {
+            background-color: var(--page-bg) !important;
+            color: var(--ink);
+        }
+        body {
+            background:
+                radial-gradient(circle at 4% 12%, rgba(255,211,77,.22), transparent 22rem),
+                radial-gradient(circle at 92% 34%, rgba(255,139,160,.17), transparent 24rem),
+                radial-gradient(circle at 62% 92%, rgba(104,205,220,.18), transparent 25rem),
+                var(--page-bg) !important;
+            font-size: 1.05rem;
+        }
+        #starfield-canvas { opacity: .14; mix-blend-mode: multiply; }
+        #particle-canvas { opacity: .7; }
+        body > header.sticky {
+            background: rgba(255,252,244,.94) !important;
+            border-bottom: 2px solid #f1dfc7;
+            box-shadow: 0 8px 24px rgba(89,72,48,.09);
+            color: var(--ink) !important;
+        }
+        body > header.sticky h1 {
+            color: #29304e !important;
+            font-size: clamp(1.2rem, 2.25vw, 1.8rem);
+            letter-spacing: -.04em;
+        }
+        body > header.sticky button[onclick="openTeacherAdmin()"] {
+            position: relative;
+            min-height: 3rem;
+            padding: .65rem 2.8rem .65rem 1rem !important;
+            border: 2px solid #f4a88f;
+            border-radius: .8rem .8rem .8rem .2rem;
+            background: #ffcb55 !important;
+            color: #302948 !important;
+            font-size: 1.2rem !important;
+            font-weight: 900;
+            transform: rotate(1deg);
+            box-shadow: 0 7px 0 #e9a845, 0 12px 20px rgba(120,79,31,.14);
+        }
+        body > header.sticky button[onclick="openTeacherAdmin()"]::after {
+            content: "↗";
+            position: absolute;
+            right: .75rem;
+            top: 50%;
+            font-size: 1.25rem;
+            transform: translateY(-50%) rotate(-12deg);
+        }
+        body > header.sticky button[onclick="openTeacherAdmin()"]:hover {
+            transform: translateY(-2px) rotate(0);
+            box-shadow: 0 9px 0 #e9a845, 0 15px 24px rgba(120,79,31,.18);
+        }
+        #nav-breadcrumb {
+            min-width: 0;
+            padding: .55rem .85rem;
+            border: 1.5px solid #efb4a2;
+            border-radius: .65rem .65rem .65rem .15rem;
+            background: #fff0e8;
+            color: #6b4050;
+            font-size: .95rem;
+            font-weight: 800;
+            transform: rotate(-1.5deg);
+        }
+        body > header.sticky #nav-breadcrumb {
+            border-color: #efb4a2 !important;
+            background: #fff0e8 !important;
+            color: #6b4050 !important;
+        }
+        body .text-slate-900, body .text-slate-800 { color: #292e4b !important; }
+        body .text-slate-700, body .text-slate-600 { color: #46516d !important; }
+        body .text-slate-500, body .text-slate-400 { color: #68728a !important; }
+        body .text-indigo-800, body .text-indigo-700, body .text-indigo-600, body .text-indigo-500 {
+            color: #4a61b2 !important;
+        }
+        body .text-amber-800, body .text-amber-700, body .text-amber-400 { color: #a9680c !important; }
+        body .text-rose-800, body .text-rose-700, body .text-rose-600, body .text-rose-400 {
+            color: #c94f61 !important;
+        }
+        body .text-emerald-800, body .text-emerald-700, body .text-emerald-600 { color: #218160 !important; }
+        body .bg-white, body .bg-slate-50, body .bg-slate-50\/50 {
+            background-color: #fffefa !important;
+        }
+        body .bg-slate-100 { background-color: #eef7ff !important; }
+        body .bg-slate-200 { background-color: #e8eef8 !important; }
+        body .bg-slate-900 { background-color: #465274 !important; color: #fff !important; }
+        body .bg-indigo-600, body .bg-indigo-700 {
+            background-color: #ff7768 !important;
+            color: #342d49 !important;
+        }
+        body .hover\:bg-indigo-700:hover { background-color: #f05e58 !important; }
+        body .bg-indigo-100, body .bg-indigo-50, body .bg-purple-100 {
+            background-color: #e8efff !important;
+        }
+        body .bg-amber-50 { background-color: #fff5d8 !important; }
+        body .bg-amber-100 { background-color: #ffe8ad !important; }
+        body .bg-rose-50 { background-color: #fff0ef !important; }
+        body .bg-rose-100 { background-color: #ffe0e4 !important; }
+        body .bg-emerald-50 { background-color: #e5f8ee !important; }
+        body .bg-emerald-100 { background-color: #d8f4e5 !important; }
+        body .border-slate-100, body .border-slate-200, body .border-slate-300 {
+            border-color: #e9d8c2 !important;
+        }
+        body input, body select, body textarea {
+            background-color: #fffefa;
+            border-color: #d9c9b8;
+            color: #292e4b;
+        }
+        body input::placeholder, body textarea::placeholder { color: #7d8293; }
+        body .hover\:bg-slate-200:hover, body .hover\:bg-slate-50:hover {
+            background-color: #e6f4ff !important;
+        }
+        body .hover\:bg-amber-300:hover { background-color: #ffe17c !important; }
+        body .hover\:bg-rose-200:hover { background-color: #ffd4db !important; }
+        body .hover\:border-indigo-400:hover, body .hover\:border-emerald-400:hover,
+        body .hover\:border-amber-400:hover { border-color: #ff927f !important; }
+        body .home-hero {
+            border: 2px solid #f3cf77;
+            border-radius: 2.2rem 1rem 2.2rem 1rem;
+            background:
+                radial-gradient(ellipse at 82% 18%, rgba(255,143,131,.2), transparent 30%),
+                linear-gradient(120deg, #fff0c7 0%, #fff8eb 48%, #e7f7ff 100%) !important;
+            box-shadow: 0 22px 50px rgba(125,94,37,.14), inset 0 0 50px rgba(255,255,255,.55);
+        }
+        .home-hero::before {
+            border-color: rgba(255,120,103,.28);
+        }
+        .home-hero::after { background: rgba(80,204,217,.2); }
+        .home-hero > div:last-child > p:first-child {
+            background: #fffefa;
+            border-color: #f2b89e;
+            color: #bf624c;
+        }
+        .home-hero h2 {
+            color: #29304e !important;
+            font-size: clamp(4rem, 13vw, 10rem);
+            letter-spacing: -.095em;
+            line-height: .78;
+        }
+        .home-hero h2 span {
+            color: #f06c58 !important;
+            text-shadow: 0 9px 28px rgba(240,108,88,.16);
+        }
+        .home-hero > div > div:first-child > p:nth-of-type(2) { color: #53617b !important; }
+        .home-hero > div:last-child > div:first-child > div > button:first-child {
+            border: 2px solid #e8ba48 !important;
+            background: #ffcf52 !important;
+            color: #342d49 !important;
+            box-shadow: 0 7px 0 #e7b246;
+        }
+        .home-hero > div:last-child > div:first-child > div > button:nth-child(2) {
+            border: 2px solid #a6d9e3 !important;
+            background: #a7e6eb !important;
+            color: #33465a !important;
+            box-shadow: 0 7px 0 #78cbd4;
+        }
+        .home-hero aside {
+            border: 2px solid #eed39a !important;
+            border-radius: 1.6rem .8rem 1.6rem .8rem;
+            background: linear-gradient(145deg, #fffefa, #f1faff) !important;
+            box-shadow: 0 12px 30px rgba(73,82,108,.12);
+        }
+        .home-hero aside::before { color: #e36a67; }
+        .home-hero aside::after { color: rgba(244,111,97,.1); }
+        .home-hero aside > div:first-child { border-color: #eadfcf !important; }
+        .home-hero aside > div:first-child > span:first-child { color: #53617b !important; }
+        .home-hero aside > button > span:first-child { color: #a9680c !important; }
+        .home-hero aside > button > span:nth-child(2) { color: #303752 !important; }
+        .home-hero aside > button > span:nth-child(2) span { color: #c97b11 !important; }
+        .home-hero aside > button > span:last-child { color: #5d6882 !important; }
+        .home-hero aside h3, .home-hero aside h4 { color: #29304e !important; }
+        .home-hero aside p { color: #5b6680 !important; }
+        .home-hero aside > button {
+            position: relative;
+            padding-right: 4.6rem !important;
+            border-color: #d9e7e8 !important;
+            color: #29304e !important;
+            box-shadow: 0 6px 0 rgba(78,100,124,.1);
+        }
+        .home-hero aside > button:nth-of-type(1) { background: #fff2bd !important; }
+        .home-hero aside > button:nth-of-type(2) { background: #ffe4e8 !important; }
+        .home-hero aside > button:nth-of-type(1)::after,
+        .home-hero aside > button:nth-of-type(2)::after {
+            position: absolute;
+            top: 50%;
+            right: .65rem;
+            padding: .25rem .5rem;
+            border-radius: 999px .45rem 999px .45rem;
+            color: #fff;
+            font: 900 .8rem/1 'Outfit', sans-serif;
+            transform: translateY(-50%) rotate(5deg);
+        }
+        .home-hero aside > button:nth-of-type(1)::after { content: "01 ↗"; background: #f27b5e; }
+        .home-hero aside > button:nth-of-type(2)::after { content: "02 ↗"; background: #6879ce; }
+        #portal-view > .category-group {
+            border: 2px solid #e8d9c8 !important;
+            box-shadow: 0 12px 28px rgba(83,73,61,.09);
+        }
+        #ask-category {
+            background: linear-gradient(130deg, #eaf7ff, #fffefa 58%, #fff4d8) !important;
+            border-color: #cce5f1 !important;
+        }
+        #games-category {
+            background: linear-gradient(140deg, #ffe8ed, #fffefa 70%) !important;
+            border-color: #f1cbd2 !important;
+        }
+        #other-category {
+            background: linear-gradient(130deg, #e6f8ee, #fffefa 74%) !important;
+            border-color: #cbe8d5 !important;
+        }
+        #portal-view > .category-group::before {
+            border-color: #e9ad49;
+            background: #ffcf5a;
+            color: #443953;
+            font-size: .78rem;
+            transform: rotate(4deg);
+        }
+        .game-icon {
+            border-color: #efcf89;
+            background: #fff1c8;
+            color: #bd781b;
+            box-shadow: inset 0 0 12px rgba(255,255,255,.7);
+        }
+        .game-icon-malaysia { background: linear-gradient(145deg, #ff8e72, #ffd25a); color: #52364b; }
+        #portal-view > .category-group > summary {
+            color: #303752 !important;
+            border-color: rgba(76,88,111,.18) !important;
+        }
+        #portal-view > .category-group > summary .category-chevron { color: #ef745f !important; }
+        #portal-view > .category-group > summary > span:first-child > span:last-child {
+            font-size: clamp(1.3rem, 2vw, 1.65rem);
+        }
+        #ask-category, #games-category, #other-category { overflow: visible; }
+        #ask-category::after, #games-category::after, #other-category::after {
+            position: absolute;
+            z-index: 0;
+            pointer-events: none;
+            font: 900 clamp(2.2rem, 5vw, 4rem)/1 'Outfit', sans-serif;
+            opacity: .18;
+        }
+        #ask-category::after {
+            content: "+08";
+            right: -.35rem;
+            bottom: 1.2rem;
+            color: #f07866;
+            transform: rotate(9deg);
+        }
+        #games-category::after {
+            content: "✳";
+            right: 1rem;
+            top: 44%;
+            color: #7580d2;
+            transform: rotate(-12deg);
+        }
+        #other-category::after {
+            content: "?!";
+            left: -.2rem;
+            bottom: .4rem;
+            color: #48a87f;
+            transform: rotate(-8deg);
+        }
+        .category-group details:not(.category-group),
+        .category-group details:not(.category-group) > div > div,
+        #other-category > div {
+            background: #fffefa !important;
+            border-color: #d8e5e9 !important;
+            color: #46516d !important;
+        }
+        .portal-choice, .home-hero aside > button,
+        #teacher-home-view > div > button, #teacher-home-view > div > div {
+            border-color: #e5d7c8 !important;
+            box-shadow: 0 9px 22px rgba(77,75,81,.1);
+        }
+        .portal-choice {
+            background: linear-gradient(145deg, #fffefa, #f4faff) !important;
+            color: #303752 !important;
+            border-radius: 1.4rem 1rem 1.4rem .7rem;
+        }
+        .portal-choice > span:first-child:not(.text-2xl) {
+            background: #e7efff;
+            color: #5263af;
+        }
+        .portal-choice h3, .portal-choice h4 { color: #303752 !important; }
+        .category-group details:not(.category-group) > div > button,
+        #games-menu > button {
+            background: #fffefa !important;
+            border-color: #e1d8ce !important;
+            color: #303752 !important;
+        }
+        .category-group details:not(.category-group) > div > button h4,
+        .category-group details:not(.category-group) > div > button p,
+        #games-menu h3, #games-menu p { color: #46516d !important; }
+        .category-group details:not(.category-group) > div > button > span:last-child,
+        #games-menu button > span:last-child { color: #ec755d !important; }
+        #teacher-dashboard > header,
+        #teacher-home-view > div > button,
+        #teacher-home-view > div > div,
+        #teacher-flights-view > div:first-child,
+        #flight-form, #flight-chart-panel > div:first-child,
+        #flight-list-panel, #flight-detail {
+            border-color: #ead9c2 !important;
+            background: linear-gradient(140deg, #fffefa, #f4faff) !important;
+            color: #303752 !important;
+            box-shadow: 0 12px 28px rgba(77,75,81,.1);
+        }
+        #teacher-dashboard > header {
+            border-left: 8px solid #ff856f !important;
+            border-radius: .7rem 1.4rem 1.4rem .7rem;
+        }
+        #teacher-dashboard > header h2 {
+            color: #303752 !important;
+            font-size: clamp(2.5rem, 5.2vw, 4.6rem);
+            line-height: .95;
+        }
+        #teacher-dashboard > header h2 span { color: #f07861 !important; }
+        #teacher-dashboard > header > div > p:first-child { color: #6571b8 !important; }
+        #teacher-dashboard > header > button {
+            background: #ff796b !important;
+            color: #332c45 !important;
+            border: 2px solid #f3a899 !important;
+            border-radius: .8rem .8rem .8rem .2rem;
+            font-size: 1.05rem;
+        }
+        #teacher-home-view h3 { color: #313752 !important; font-size: 2rem; }
+        #teacher-home-view > div > button {
+            position: relative;
+            min-height: 15rem;
+            padding-right: 4rem !important;
+            text-align: left;
+            border-width: 2px;
+            background: #fffefa !important;
+        }
+        #teacher-home-view > div > button:nth-child(1) { transform: rotate(-.7deg); }
+        #teacher-home-view > div > button:nth-child(2) { transform: translateY(1.1rem) rotate(.8deg); }
+        #teacher-home-view > div > button::after {
+            position: absolute;
+            right: .8rem;
+            top: 50%;
+            padding: .35rem .55rem;
+            border-radius: 999px .45rem 999px .45rem;
+            color: #fff;
+            font: 900 .85rem/1 'Outfit', sans-serif;
+            writing-mode: vertical-rl;
+            transform: translateY(-50%) rotate(180deg);
+        }
+        #teacher-home-view > div > button:nth-child(1)::after { content: "01 / OPEN"; background: #f07861; }
+        #teacher-home-view > div > button:nth-child(2)::after { content: "02 / OPEN"; background: #6575ce; }
+        #teacher-home-view > div > button h4 { color: #303752 !important; font-size: 1.6rem; }
+        #teacher-home-view > div > button p { color: #5d6882 !important; font-size: 1.05rem !important; }
+        #teacher-home-view > div > button > span:last-child { color: #e86d55 !important; }
+        #teacher-home-view > div > div {
+            border-style: dashed;
+            background: #f3f0ff !important;
+            opacity: 1;
+        }
+        #teacher-home-view > div > div h4 { color: #303752 !important; font-size: 1.5rem; }
+        #teacher-flights-view > div:first-child {
+            border: 2px solid #f0d7a3 !important;
+            background: linear-gradient(120deg, #fff2d6, #f5fbff 70%) !important;
+        }
+        #teacher-flights-view > div:first-child h3 { color: #303752 !important; font-size: 2.1rem; }
+        #teacher-flights-view button[onclick="showTeacherHome()"],
+        #teacher-records-view button[onclick="showTeacherHome()"],
+        #mind-games-view button[onclick="showGamesMenu()"] { color: #5967b3 !important; }
+        #flight-form fieldset {
+            border-color: #d9e5e9 !important;
+            background: #f7fbff !important;
+            box-shadow: 0 5px 16px rgba(68,93,109,.06);
+        }
+        #flight-form label, #flight-form legend, #flight-chart-panel label {
+            color: #45516d !important;
+        }
+        #flight-form input, #flight-form select, #flight-form textarea, #fl-route-filter {
+            border-color: #d4dfeb !important;
+            background: #fffefa !important;
+            color: #29304e !important;
+        }
+        #flight-form input:focus, #flight-form select:focus, #flight-form textarea:focus,
+        #fl-route-filter:focus {
+            border-color: #ff8a75 !important;
+            background: #fffefa !important;
+            box-shadow: 0 0 0 4px rgba(255,138,117,.18) !important;
+        }
+        #flight-form input::placeholder, #flight-form textarea::placeholder { color: #858b9a !important; }
+        #flight-form option { background: #fffefa !important; color: #29304e !important; }
+        #flight-form-title { color: #303752 !important; font-size: 1.65rem; }
+        #flight-form > p, #flight-option-manager > p { color: #5f6b83 !important; }
+        #flight-option-manager {
+            border-color: #dfcfae !important;
+            background: #fff8e6 !important;
+        }
+        #flight-option-manager > summary, #flight-option-manager h5 { color: #8c5a18 !important; }
+        #flight-option-manager .flight-option-item { background: #fffefa !important; border-color: #e8d9c7 !important; }
+        #flight-option-manager .flight-option-item span { color: #37415d !important; }
+        #flight-option-manager .flight-option-item button { color: #37415d !important; }
+        #flight-chart-panel > div:first-child { background: linear-gradient(140deg, #fffefa, #f4fbff) !important; }
+        #flight-chart-panel h4 { color: #303752 !important; font-size: 1.9rem; }
+        #flight-chart-panel p { color: #5e6a84 !important; }
+        #flight-chart-panel span[class*="bg-purple-950/40"] {
+            border-color: #dfcdf1 !important;
+            background: #f3eaff !important;
+            color: #7355a6 !important;
+        }
+        .flight-chart-surface {
+            border-color: #d4e5ef !important;
+            background:
+                radial-gradient(ellipse at 15% 0%, rgba(255,207,90,.16), transparent 48%),
+                linear-gradient(145deg, #fffefa, #eff9ff) !important;
+            box-shadow: inset 0 1px rgba(255,255,255,.8), 0 12px 28px rgba(79,106,125,.09);
+        }
+        .flight-chart-surface:hover { border-color: #9dcbd8 !important; }
+        #flight-chart-rate-status { background: #e6f5ff !important; color: #375871 !important; }
+        #flight-chart-rate-status.bg-rose-50 { background: #fff0ef !important; color: #ad4351 !important; }
+        #flight-chart-panel a { color: #4f62b6 !important; }
+        #flight-chart-legend .airline-legend-item {
+            border-color: #e5d6c6;
+            background: #fffefa;
+        }
+        #flight-chart-panel .currency-chip {
+            border-color: #d7dcec;
+            background: #f2f5ff;
+            color: #4c587b;
+        }
+        #flight-chart-panel .currency-chip[aria-pressed="true"] {
+            border-color: #f2bd43;
+            background: #ffdc72;
+            color: #45344b;
+        }
+        #flight-list-panel thead tr { background: #e8f4ff !important; color: #34425e !important; }
+        #flight-list-panel th, #flight-table-body td { color: #46516d !important; }
+        #flight-table-body tr:hover { background: #fff2d5 !important; }
+        #flight-table-body td:nth-child(2), #flight-table-body td:nth-child(5),
+        #flight-table-body td:nth-child(6) { color: #456b89 !important; }
+        #flight-table-body td:nth-child(4), #flight-table-body td:nth-child(7) { color: #9a6416 !important; }
+        #flight-table-body td:nth-child(8), #flight-table-body td:nth-child(9) { color: #397c70 !important; }
+        #module-linear-search > div:first-child, #mind-games-view > div:first-child,
+        #game-setup, #game-play, #game-result, #game-play > div:first-child,
+        #game-visual, #game-result, #bank-fasa1, #bank-fasa2 {
+            background: #fffefa !important;
+            border-color: #e5d8c9 !important;
+            color: #303752 !important;
+        }
+        #module-linear-search h2, #module-linear-search h3, #games-menu h3,
+        #game-setup-title, #game-play-title, #game-question,
+        #game-result h3, #popup-title { color: #303752 !important; }
+        #module-linear-search p, #game-setup-description, #game-setup-refs,
+        #game-result-message, #popup-desc { color: #56627a !important; }
+        #module-linear-search code { background: #eaf3ff !important; color: #5364ad !important; }
+        #game-setup legend, #game-level-label, #game-score, #game-result h3 {
+            color: #bd7618 !important;
+        }
+        #game-progress, #game-final-score { color: #586abe !important; }
+        #game-visual { background: #f0fbf7 !important; }
+        #slots-fasa1 > .drop-target, #slots-fasa2 .slot-box {
+            background: #f2f8ff !important;
+            border-color: #cbdced !important;
+            color: #46516d !important;
+        }
+        #slots-fasa1 > .drop-target:has([data-text]), #slots-fasa2 .slot-box:has([data-text]) {
+            background: #fff3d4 !important;
+            border-color: #f2c65e !important;
+        }
+        #game-answers .game-answer-button {
+            background: #fffefa !important;
+            border-color: #d7e1ea !important;
+            color: #35405c !important;
+        }
+        #game-answers .game-answer-button:hover:not(:disabled) {
+            background: #edf7ff !important;
+            border-color: #8bbbd0 !important;
+        }
+        #game-answers .game-answer-button.is-correct {
+            background: #e0f6e8 !important;
+            border-color: #70c69a !important;
+            color: #286c4f !important;
+        }
+        #game-answers .game-answer-button.is-wrong {
+            background: #ffebea !important;
+            border-color: #f18b88 !important;
+            color: #a94454 !important;
+        }
+        #student-modal > div, #teacher-login-modal > form,
+        #teacher-password-reset-modal > form, #popup-modal > div[role="dialog"] {
+            border-color: #ead9c2 !important;
+            background: linear-gradient(145deg, #fffefa, #f4faff) !important;
+            box-shadow: 0 24px 60px rgba(56,60,82,.2);
+            color: #303752 !important;
+        }
+        #student-modal h3, #teacher-login-modal h3,
+        #teacher-password-reset-modal h3, #popup-title { color: #e8755e !important; }
+        #student-modal label, #teacher-login-modal label,
+        #teacher-password-reset-modal label { color: #46516d !important; }
+        #student-modal p, #teacher-login-modal p,
+        #teacher-password-reset-modal p { color: #647089 !important; }
+        #teacher-login-modal a, #teacher-password-reset-modal a,
+        #teacher-login-modal button.text-indigo-600,
+        #teacher-password-reset-modal button.text-indigo-600 { color: #5769b5 !important; }
+        #popup-cancel-btn { background: #eaf1ff !important; color: #4d5eaa !important; }
+        #portal-view > .home-hero, #other-category { grid-column: 1 / -1; }
+        #portal-view > .home-hero { margin-bottom: .35rem; }
+        #portal-view > .category-group { margin-top: .55rem; }
+        .home-hero, .category-group, .portal-choice,
+        #teacher-dashboard > header, #teacher-home-view > div > button,
+        #teacher-flights-view > div:first-child, #flight-form,
+        #flight-chart-panel > div:first-child, #flight-list-panel {
+            animation: none !important;
+        }
+        .home-hero aside > button:nth-of-type(1) { transform: translateX(-.2rem) rotate(-1deg); }
+        .home-hero aside > button:nth-of-type(2) { transform: translateX(.3rem) rotate(1deg); }
+        .home-hero aside > button:hover,
+        #teacher-home-view > div > button:hover { transform: translateY(-4px) rotate(0) !important; }
+        #teacher-home-view > div > button:nth-child(2) { transform: translateY(1.1rem) rotate(.8deg); }
+        .category-group .text-indigo-800, .category-group .text-indigo-700,
+        .category-group .text-indigo-600, .category-group .text-indigo-500 {
+            color: #4c62b5 !important;
+        }
+        .category-group .text-rose-400, .category-group .text-rose-500 {
+            color: #c94f61 !important;
+        }
+        body .text-xs { font-size: .96rem !important; line-height: 1.5; }
+        body .text-sm { font-size: 1.07rem !important; line-height: 1.5; }
+        body [class*="text-[10px]"] { font-size: .84rem !important; }
+        body [class*="text-[11px]"] { font-size: .88rem !important; }
+        body > header.sticky h1 { font-size: clamp(1.2rem, 2.25vw, 1.8rem) !important; }
+        #teacher-home-view h4 { font-size: 1.55rem; }
+        #teacher-flights-view .flight-tab { font-size: 1.05rem; }
+        #teacher-flights-view .flight-tab[aria-selected="true"] {
+            border-color: #e7ae42 !important;
+            background: #ffdf7b !important;
+            color: #43344a !important;
+            box-shadow: 0 6px 16px rgba(175,125,43,.16);
+        }
+        .game-level-button {
+            border-color: #d7dfee !important;
+            background: #f5f8ff !important;
+            color: #35405c !important;
+        }
+        .game-level-button[aria-pressed="true"] {
+            border-color: #e8b548 !important;
+            background: #ffebaf !important;
+            color: #43344a !important;
+            box-shadow: 0 5px 14px rgba(175,125,43,.14);
+        }
+        #game-feedback.text-emerald-700 { color: #218160 !important; }
+        #game-feedback.text-rose-700, #game-source { color: #5263b4 !important; }
+        :focus-visible { outline-color: #fa806d; }
+        #teacher-dashboard > header > button { font-size: 1.05rem; }
+        #toast-box .toast { background: #5665ae !important; color: #fff !important; }
+        #toast-box .toast.error { background: #d95c64 !important; }
+        #toast-box .toast.ok { background: #338d6c !important; }
+        ::selection { background: #ffcf5a; color: #30304a; }
+        ::-webkit-scrollbar-track { background: #fff8eb; }
+        ::-webkit-scrollbar-thumb { background: #f0ba73; border-radius: 8px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f07861; }
+        @media (max-width: 640px) {
+            .home-hero h2 { font-size: clamp(3.9rem, 16vw, 5rem); }
+            .home-hero aside { padding-right: 3.5rem; }
+            #teacher-home-view > div > button:nth-child(2) { transform: rotate(.5deg); }
+        }
+        @media (min-width: 1024px) {
+            body > header.sticky > div > h1 { width: auto !important; flex: 1 1 auto; }
+            body > header.sticky > div > div:last-child { flex-wrap: nowrap; }
+        }
+        body::before, body::after {
+            position: fixed;
+            z-index: 0;
+            pointer-events: none;
+            color: rgba(82, 98, 181, .12);
+            font: 900 clamp(1.2rem, 2.4vw, 2.5rem)/1.6 'Outfit', sans-serif;
+            white-space: pre;
+        }
+        body::before {
+            content: "✳  08\A   ↗  21\A  ✦  04";
+            top: 18vh;
+            left: .8vw;
+            transform: rotate(-8deg);
+        }
+        body::after {
+            content: "17  ✦\A  +  03\A ✳  12";
+            right: .8vw;
+            bottom: 10vh;
+            color: rgba(238, 117, 91, .13);
+            transform: rotate(7deg);
+        }
+        #portal-view > .category-group::before {
+            border-radius: .25rem !important;
+            box-shadow: 3px 4px 0 rgba(119, 86, 34, .12);
+        }
+        #games-menu {
+            gap: clamp(1rem, 2vw, 1.5rem) !important;
+            align-items: stretch;
+        }
+        #games-menu > button {
+            position: relative;
+            display: flex;
+            min-height: 17rem;
+            flex-direction: column;
+            overflow: hidden;
+            padding: 1.5rem !important;
+            border: 2px solid #d6e0e9 !important;
+            border-radius: 1.4rem .8rem 1.4rem 1rem !important;
+            background: linear-gradient(145deg, #fffefa, #f3f9ff 78%) !important;
+            box-shadow: 0 9px 22px rgba(77, 93, 118, .09);
+            transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background .2s ease;
+        }
+        #games-menu > button::after {
+            position: absolute;
+            top: .8rem;
+            right: .8rem;
+            color: #6474c0;
+            font: 900 .8rem/1 'Outfit', sans-serif;
+            opacity: .8;
+            transform: rotate(5deg);
+        }
+        #games-menu > button:nth-child(1)::after { content: "01 / JAWI"; }
+        #games-menu > button:nth-child(2)::after { content: "02 / WORLD"; }
+        #games-menu > button:nth-child(3)::after { content: "03 / MY"; }
+        #games-menu > button:nth-child(4)::after { content: "04 / LOGIC"; }
+        #games-menu > button h3 { margin-top: 1rem !important; font-size: 1.35rem; }
+        #games-menu > button p { font-size: 1rem !important; line-height: 1.55; }
+        #games-menu > button > span:last-child {
+            display: inline-flex;
+            width: fit-content;
+            margin-top: auto !important;
+            padding: .5rem .75rem;
+            border: 1px solid #f1c7a6;
+            border-radius: .45rem .8rem .45rem .8rem;
+            background: #fff3dc;
+            color: #a74d3e !important;
+            font-size: .95rem !important;
+        }
+        #games-menu > button:hover {
+            transform: translateY(-5px) rotate(-.5deg);
+            border-color: #eba94f !important;
+            background: linear-gradient(140deg, #fff0c8, #fff8e9 55%, #e9f8ff) !important;
+            box-shadow: 0 15px 28px rgba(173, 126, 48, .16);
+        }
+        .category-group details:not(.category-group) > div > button:hover {
+            border-color: #e4a95c !important;
+            background: linear-gradient(135deg, #fff0cb, #f4fbff) !important;
+            box-shadow: 0 8px 18px rgba(173, 126, 48, .12);
+        }
+        #mind-games-view > div:first-child {
+            gap: 1rem;
+            margin-bottom: .35rem;
+            padding: 1.25rem clamp(1.25rem, 3vw, 2rem) !important;
+            border: 1px solid #e4d7c8 !important;
+            border-bottom: 3px solid #e7b658 !important;
+            border-radius: 1.2rem .75rem 1.2rem .75rem;
+            background: linear-gradient(125deg, #fffefa, #f1f8ff 72%, #fff5df) !important;
+            box-shadow: 0 8px 20px rgba(79, 93, 120, .08);
+        }
+        #mind-games-view > div:first-child h2 { font-size: clamp(2rem, 4vw, 3rem); }
+        #game-setup { padding: clamp(1.5rem, 4vw, 2.5rem) !important; }
+        .flight-direction-trigger {
+            display: inline-flex;
+            min-width: 10rem;
+            align-items: center;
+            gap: .55rem;
+            padding: .55rem .65rem;
+            border: 1px solid #c9e2dd;
+            border-radius: .7rem 1rem .7rem 1rem;
+            background: linear-gradient(135deg, #effcf5, #eaf8ff);
+            color: #315d64;
+            text-align: left;
+            transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+        }
+        .flight-direction-trigger:hover {
+            transform: translateY(-2px);
+            border-color: #6bb9a6;
+            box-shadow: 0 7px 15px rgba(68, 145, 130, .16);
+        }
+        .flight-direction-trigger-icon { color: #5272bd; font-size: 1.25rem; }
+        .flight-direction-trigger-copy { display: grid; gap: .1rem; min-width: 0; }
+        .flight-direction-trigger-copy strong {
+            max-width: 12rem;
+            overflow: hidden;
+            color: #315d64;
+            font-size: .9rem;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .flight-direction-trigger-copy small { color: #61798b; font-size: .75rem; }
+        .flight-direction-trigger-arrow { margin-left: auto; color: #e87a58; font-weight: 900; }
+        .flight-direction-dialog {
+            width: min(42rem, calc(100vw - 2rem));
+            max-width: none;
+            max-height: min(85vh, 48rem);
+            padding: 0;
+            overflow: auto;
+            border: 0;
+            border-radius: 1.25rem .75rem 1.25rem .75rem;
+            background: transparent;
+            color: #303752;
+            box-shadow: 0 24px 70px rgba(39, 52, 74, .22);
+        }
+        .flight-direction-dialog[open] { animation: flight-direction-enter .22s ease-out both; }
+        @keyframes flight-direction-enter {
+            from { opacity: 0; transform: translateY(12px) scale(.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .flight-direction-dialog::backdrop { background: rgba(48, 55, 82, .42); backdrop-filter: blur(4px); }
+        .flight-direction-dialog-card {
+            padding: clamp(1.25rem, 4vw, 2rem);
+            border: 2px solid #e6d5bd;
+            border-radius: inherit;
+            background:
+                radial-gradient(circle at 100% 0, rgba(255, 212, 108, .25), transparent 35%),
+                linear-gradient(145deg, #fffefa, #eff8ff);
+        }
+        .flight-direction-dialog-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #e7ded2;
+        }
+        .flight-direction-dialog-kicker {
+            margin: 0 0 .35rem;
+            color: #6875b7;
+            font: 800 .75rem/1.2 'Outfit', sans-serif;
+            letter-spacing: .12em;
+        }
+        .flight-direction-dialog-header h2 {
+            margin: 0;
+            color: #303752;
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            font-weight: 900;
+        }
+        .flight-direction-dialog-close {
+            width: 2.5rem;
+            height: 2.5rem;
+            flex: 0 0 auto;
+            border: 1px solid #e7c2b4;
+            border-radius: .65rem .9rem .65rem .9rem;
+            background: #fff0e8;
+            color: #a74d3e;
+            font-size: 1.7rem;
+            line-height: 1;
+        }
+        .flight-direction-dialog-close:hover { background: #ffe1d1; }
+        .flight-direction-route {
+            margin: 1rem 0 .3rem;
+            color: #4759a6;
+            font: 800 clamp(1.2rem, 3.4vw, 1.7rem)/1.35 'Outfit', sans-serif;
+        }
+        .flight-direction-transit-note { margin: 0 0 1rem; color: #68758a; font-size: .95rem; }
+        .flight-direction-legs { display: grid; gap: .75rem; }
+        .flight-direction-leg {
+            display: grid;
+            grid-template-columns: auto minmax(0, 1fr);
+            align-items: center;
+            gap: .35rem .7rem;
+            padding: .9rem 1rem;
+            border: 1px solid #d8e6e5;
+            border-radius: .8rem 1rem .8rem 1rem;
+            background: rgba(255, 255, 255, .8);
+        }
+        .flight-direction-leg-number {
+            grid-row: span 3;
+            align-self: start;
+            padding: .35rem .45rem;
+            border-radius: .3rem;
+            background: #ffdf87;
+            color: #55452d;
+            font: 900 .8rem/1 'Outfit', sans-serif;
+        }
+        .flight-direction-leg-route { color: #34415d; font-size: 1rem; }
+        .flight-direction-leg-aircraft { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .55rem; }
+        .flight-direction-leg-aircraft > span:first-child { color: #718094; font-size: .85rem; }
+        .flight-direction-leg-aircraft > span:last-child { color: #45516d; font-weight: 700; }
+        @media (max-width: 640px) {
+            body::before { left: -.5rem; opacity: .65; }
+            body::after { right: -.5rem; opacity: .65; }
+            #games-menu > button { min-height: 15rem; }
+            .flight-direction-trigger { min-width: 8.5rem; }
+            .flight-direction-leg { grid-template-columns: auto minmax(0, 1fr); }
+        }
+        .airline-logo.airline-logo-icon {
+            width: 2.4rem !important;
+            height: 2.4rem !important;
+            padding: 0 !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            background: transparent !important;
+            object-fit: contain;
+        }
+        .airline-logo-crop-right {
+            object-fit: cover !important;
+            object-position: right center;
+        }
+        .airline-legend-item { gap: .35rem; }
+        #flight-form .airline-legend-item { min-height: 2.6rem; }
+        #teacher-records-view > div.overflow-x-auto {
+            border: 1px solid #cdd9e7 !important;
+            background: #fffefa !important;
+            box-shadow: 0 12px 26px rgba(65, 81, 110, .1);
+        }
+        #teacher-records-view thead tr {
+            background: linear-gradient(100deg, #dceeff, #fff0cf) !important;
+            color: #303e60 !important;
+        }
+        #teacher-records-view thead th {
+            border-bottom: 2px solid #cbd8e7 !important;
+            color: #34425f !important;
+        }
+        #student-table-body tr {
+            border-bottom: 1px solid #dce5ed !important;
+            background: #fffefa !important;
+            transition: background-color .18s ease, box-shadow .18s ease;
+        }
+        #student-table-body tr:nth-child(even) { background: #eff7ff !important; }
+        #student-table-body td {
+            color: #34435e !important;
+            font-size: 1rem;
+        }
+        #student-table-body td:first-child { color: #5869ae !important; font-weight: 800; }
+        #student-table-body tr:hover {
+            background: #ffedc5 !important;
+            box-shadow: inset 4px 0 #e7775b;
+        }
+        #student-table-body td button:first-child {
+            border: 1px solid #e9bd57;
+            background: #ffedb5 !important;
+            color: #735119 !important;
+        }
+        #student-table-body td button:first-child:hover {
+            background: #ffdf83 !important;
+            color: #5c3c0d !important;
+        }
+        #student-table-body td button:last-child {
+            border: 1px solid #f0b0a7;
+            background: #ffe4e1 !important;
+            color: #a53f4b !important;
+        }
+        #student-table-body td button:last-child:hover {
+            background: #ffc9c1 !important;
+            color: #842d3a !important;
+        }
+        #teacher-records-view button[onclick="downloadCSV()"] {
+            border: 1px solid #7889cf !important;
+            background: #5267b2 !important;
+            color: #fff !important;
+        }
+        #teacher-records-view button[onclick="downloadCSV()"]:hover {
+            background: #40549c !important;
+            color: #fff !important;
+        }
+        #teacher-records-view button[onclick="clearAllData()"] {
+            border: 1px solid #efb4aa !important;
+            background: #ffe3df !important;
+            color: #a4404b !important;
+        }
+        #teacher-records-view button[onclick="clearAllData()"]:hover {
+            background: #ffd0c7 !important;
+            color: #842f3b !important;
+        }
+        :is(#teacher-records-view, #teacher-flights-view, #mind-games-view) button.hover\:underline:not(:disabled):hover {
+            padding: .3rem .5rem;
+            border-radius: .55rem;
+            background: #eaf0ff !important;
+            color: #3e529e !important;
+            box-shadow: none !important;
+            transform: translateY(-1px) !important;
+        }
+        .flight-segments-grid { gap: clamp(1rem, 2vw, 1.5rem) !important; }
+        .flight-route-fieldset {
+            width: 100%;
+            min-width: 0;
+            padding: 1.25rem !important;
+            border: 2px solid #d6e0ec !important;
+            background: linear-gradient(145deg, #f4f9ff, #fffaf0) !important;
+        }
+        .flight-route-legend {
+            max-width: 100%;
+            color: #40559f !important;
+            font-size: 1rem !important;
+            line-height: 1.4;
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+        .flight-route-legend span { color: #b35a3d !important; font-weight: 900; }
+        #flight-form label { color: #35435f !important; font-weight: 700 !important; }
+        #flight-form fieldset label { color: #3f4c68 !important; }
+        #flight-form fieldset select, #flight-form fieldset input {
+            min-width: 0;
+            border-color: #cbd8e7 !important;
+            background: #fffefa !important;
+            color: #27334e !important;
+        }
+        @media (max-width: 767px) {
+            .flight-segments-grid { grid-template-columns: minmax(0, 1fr) !important; }
         }
     </style>
 </head>
@@ -1098,13 +2205,20 @@
 
                 <form id="flight-form" onsubmit="saveFlightPrice(event)" class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 space-y-4">
                     <h4 id="flight-form-title" class="font-bold text-slate-900">Tambah harga baharu</h4>
-                    <p class="text-xs text-slate-500">Pilihan tersuai disimpan dalam pelayar ini dan akan tersedia semula; nilai dalam rekod turut dipulihkan apabila data dimuatkan.</p>
+                    <p class="text-xs text-slate-500">Pilihan tersuai disimpan dalam pelayar ini. Mengedit atau memadam pilihan hanya mengubah senarai pilihan; rekod penerbangan dan pangkalan data tidak berubah.</p>
+                    <details id="flight-option-manager" class="p-3">
+                        <summary>Urus pilihan tersuai yang disimpan</summary>
+                        <p class="mt-2 text-xs text-slate-400">Edit atau padam pilihan pada pelayar ini sahaja. Tindakan ini tidak mengubah rekod harga yang telah disimpan.</p>
+                        <div id="flight-option-manager-list" class="mt-3 space-y-3"></div>
+                    </details>
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                         <label class="block text-sm font-medium text-slate-700">Syarikat penerbangan
                             <select id="fl-airline" required onchange="updateFlightChoice('airline'); updateFlightSegments()" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2.5 touch-target">
                                 <option value="Singapore Airlines (SQ)">Singapore Airlines (SQ)</option>
                                 <option value="Qantas (QF)">Qantas (QF)</option>
                                 <option value="Malaysia Airlines (MH)">Malaysia Airlines (MH)</option>
+                                <option value="Air Asia (AK)">Air Asia (AK)</option>
+                                <option value="China Southern Airlines (CZ)">China Southern Airlines (CZ)</option>
                                 <option value="Air New Zealand (NZ)">Air New Zealand (NZ)</option>
                                 <option value="Virgin Australia (VA)">Virgin Australia (VA)</option>
                                 <option value="__other__">Lain-lain (isi sendiri)</option>
@@ -1159,9 +2273,9 @@
                         <label class="block text-sm font-medium text-slate-700">Tarikh balik
                             <input id="fl-return" type="date" lang="ms-MY" value="2027-06-11" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2.5 touch-target">
                         </label>
-                        <div class="sm:col-span-2 lg:col-span-3 grid md:grid-cols-2 gap-4">
-                            <fieldset class="rounded-xl border border-slate-200 p-4 space-y-3">
-                                <legend class="px-1 text-sm font-semibold text-slate-800">Pergi · <span id="fl-outbound-route-label">laluan pergi</span></legend>
+                        <div class="flight-segments-grid sm:col-span-2 lg:col-span-3 grid min-w-0 md:grid-cols-2 gap-4">
+                            <fieldset class="flight-route-fieldset rounded-xl border border-slate-200 p-4 space-y-3">
+                                <legend class="flight-route-legend px-1 text-sm font-semibold text-slate-800">Pergi · <span id="fl-outbound-route-label">laluan pergi</span></legend>
                                 <label class="block text-sm font-medium text-slate-700">Transit pergi (lapangan terbang)
                                     <select id="fl-transit" onchange="updateFlightChoice('transit'); updateFlightSegments()" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2.5 touch-target">
                                         <option value="">Tiada transit</option>
@@ -1193,8 +2307,8 @@
                                     <input id="fl-outbound-aircraft-2-other" maxlength="80" onchange="rememberAircraftChoice('outbound-aircraft-2')" placeholder="Nama/model pesawat" class="hidden mt-2 w-full border border-slate-300 rounded-lg px-3 py-2.5 touch-target">
                                 </label>
                             </fieldset>
-                            <fieldset class="rounded-xl border border-slate-200 p-4 space-y-3">
-                                <legend class="px-1 text-sm font-semibold text-slate-800">Balik · <span id="fl-inbound-route-label">laluan balik</span></legend>
+                            <fieldset class="flight-route-fieldset rounded-xl border border-slate-200 p-4 space-y-3">
+                                <legend class="flight-route-legend px-1 text-sm font-semibold text-slate-800">Balik · <span id="fl-inbound-route-label">laluan balik</span></legend>
                                 <label class="block text-sm font-medium text-slate-700">Transit balik (lapangan terbang)
                                     <select id="fl-transit-return" onchange="updateFlightChoice('transit-return'); updateFlightSegments()" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2.5 touch-target">
                                         <option value="">Tiada transit</option>
@@ -1240,6 +2354,13 @@
 
                 <div id="flight-chart-panel" class="hidden space-y-4">
                     <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 space-y-4">
+                        <div class="flex flex-wrap items-start justify-between gap-3">
+                            <div>
+                                <h4 class="text-xl sm:text-2xl font-extrabold text-white">Trend harga penerbangan</h4>
+                                <p class="mt-1 text-xs sm:text-sm text-slate-400">Bandingkan harga mengikut tarikh semakan dan syarikat penerbangan.</p>
+                            </div>
+                            <span class="rounded-full border border-purple-400/40 bg-purple-950/40 px-3 py-1 text-[10px] font-bold uppercase tracking-[.16em] text-purple-200">Flight insights</span>
+                        </div>
                         <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
                             <label class="block min-w-0 flex-1 text-sm font-medium text-slate-700">Destinasi
                                 <select id="fl-route-filter" onchange="renderFlightChart()" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2.5 touch-target"></select>
@@ -1251,8 +2372,8 @@
                             <p class="text-[11px] font-semibold uppercase tracking-[.14em] text-slate-500">Mata wang paparan</p>
                             <div id="flight-chart-currency-options" class="flex flex-wrap gap-2" role="group" aria-label="Pilih mata wang untuk graf"></div>
                         </div>
-                        <p class="text-xs text-slate-500">Titik pada tarikh yang sama berkongsi kedudukan mendatar. Klik titik untuk melihat rekodnya.</p>
-                        <div class="relative h-72 sm:h-96"><canvas id="flight-chart" aria-label="Graf perubahan harga tiket mengikut tarikh"></canvas></div>
+                        <p class="text-xs text-slate-500">Gerakkan penuding untuk melihat harga; klik titik untuk membuka butiran rekod. Tarikh dipaparkan sebagai hari/bulan/tahun.</p>
+                        <div class="flight-chart-surface relative h-72 sm:h-96"><canvas id="flight-chart" aria-label="Graf perubahan harga tiket mengikut tarikh"></canvas></div>
                         <p id="flight-chart-empty" class="hidden text-center text-sm text-slate-500">Belum ada data. Isi data dahulu di tab Isi Data.</p>
                         <p class="text-xs text-slate-500">Kadar tukaran daripada <a href="https://exchangerate.fun/" target="_blank" rel="noopener noreferrer" class="underline">ExchangeRate.fun</a> (dikemas kini setiap jam); nilai ialah anggaran dan kadar bank/kad mungkin berbeza. Setiap garisan membandingkan syarikat dan lapangan terbang asal untuk destinasi yang dipilih. Klik titik untuk lihat butiran.</p>
                     </div>
@@ -1393,33 +2514,6 @@
                             </button>
                         </div>
                     </details>
-                </div>
-            </details>
-
-            <details id="news-category" class="category-group space-y-4 reveal">
-                <summary class="flex items-center justify-between gap-3 border-b border-slate-200 pb-3 cursor-pointer">
-                    <span class="flex items-center gap-2 min-w-0"><span class="text-xl arcade-icon" aria-hidden="true">📰</span><span class="text-lg sm:text-xl font-bold text-slate-900">Berita <span class="text-amber-400">Terkini</span></span></span>
-                    <span class="category-chevron shrink-0 text-xl text-slate-500 transition-transform">⌄</span>
-                </summary>
-                <div class="space-y-4">
-                    <p class="text-sm text-slate-600">Tajuk 24 jam terkini daripada Bernama, Astro Awani, Berita Harian, Reuters dan AP News melalui Google News dan RSS2JSON. Artikel dibuka melalui Google News; semak laporan lain untuk mendapatkan perspektif berbeza. Topik ditentukan berdasarkan perkataan dalam tajuk.</p>
-                    <p class="text-xs text-slate-500">Membuka kategori ini membuat permintaan ke RSS2JSON; perkhidmatan tersebut menerima alamat IP pelawat. Ketersediaan dan kandungan bergantung pada suapan dan cache pihak ketiga.</p>
-                    <div class="news-controls">
-                        <label for="news-filter">Topik
-                            <select id="news-filter">
-                                <option value="all">Semua topik</option>
-                                <option value="world">Dunia &amp; geopolitik</option>
-                                <option value="defence">Pertahanan &amp; keselamatan siber</option>
-                                <option value="tech">AI &amp; teknologi</option>
-                                <option value="health">Kesihatan</option>
-                                <option value="culture">Malaysia &amp; budaya</option>
-                                <option value="sport">Sukan</option>
-                            </select>
-                        </label>
-                        <button id="news-refresh" type="button" class="news-refresh">↻ Muat semula berita</button>
-                    </div>
-                    <p id="news-status" class="text-sm text-slate-600" role="status" aria-live="polite">Buka kategori untuk memuatkan berita.</p>
-                    <div id="news-list" class="news-grid"></div>
                 </div>
             </details>
 
@@ -1589,6 +2683,19 @@
 
     <div id="toast-box" aria-live="polite"></div>
 
+    <dialog id="flight-direction-dialog" class="flight-direction-dialog" aria-labelledby="flight-direction-dialog-title" onclick="handleFlightDirectionDialogClick(event)">
+        <div class="flight-direction-dialog-card">
+            <header class="flight-direction-dialog-header">
+                <div>
+                    <p class="flight-direction-dialog-kicker">FLIGHT NOTES / 08</p>
+                    <h2 id="flight-direction-dialog-title">Butiran perjalanan</h2>
+                </div>
+                <button type="button" class="flight-direction-dialog-close" onclick="closeFlightDirectionDetails()" aria-label="Tutup butiran">×</button>
+            </header>
+            <div id="flight-direction-dialog-content" class="flight-direction-dialog-content"></div>
+        </div>
+    </dialog>
+
     <!-- Modal Notifikasi Popup -->
     <div id="popup-modal" class="fixed inset-0 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center z-[70] p-4" onclick="handleModalBackdrop(event, 'popup-modal')">
         <div id="popup-confetti" aria-hidden="true"></div>
@@ -1606,140 +2713,6 @@
         </div>
     </div>
 
-    <script>
-        (() => {
-            const feeds = [
-                { name: 'Bernama', domain: 'bernama.com', locale: 'MY:en', language: 'en-MY', suffix: / - Bernama$/i },
-                { name: 'Astro Awani', domain: 'astroawani.com', locale: 'MY:ms', language: 'ms', suffix: / - (?:Astro Awani|Awani International)$/i },
-                { name: 'Berita Harian', domain: 'bharian.com.my', locale: 'MY:ms', language: 'ms', suffix: / - (?:Berita Harian|BH Online)$/i },
-                { name: 'Reuters', domain: 'reuters.com', locale: 'US:en', language: 'en-US', suffix: / - Reuters$/i },
-                { name: 'AP News', domain: 'apnews.com', locale: 'US:en', language: 'en-US', suffix: / - (?:AP News|The Associated Press)$/i }
-            ];
-            const topics = [
-                { id: 'defence', label: 'Pertahanan & siber', match: /\b(military|defence|defense|army|navy|air force|militer|tentera|pertahanan|siber|cyber|ransomware|hack|missile|drone|dron|senjata)\b/i },
-                { id: 'tech', label: 'AI & teknologi', match: /\b(ai|artificial intelligence|kecerdasan buatan|technology|teknologi|digital|gadget|telefon|phone|smartphone|robot|semiconductor|semikonduktor)\b/i },
-                { id: 'health', label: 'Kesihatan', match: /\b(health|healthcare|kesihatan|hospital|vaccine|vaksin|disease|penyakit|virus|medical|perubatan|cancer|kanser|mental)\b/i },
-                { id: 'sport', label: 'Sukan', match: /\b(sport|sukan|football|soccer|bola|liga|league|fifa|piala|cup|badminton)\b/i },
-                { id: 'culture', label: 'Malaysia & budaya', match: /\b(malaysia|malaysian|malaysians|merdeka|budaya|culture|cultural|heritage|warisan|festival|perayaan)\b/i },
-                { id: 'world', label: 'Dunia & geopolitik', match: /\b(world|global|dunia|antarabangsa|geopolitic|diplomacy|diplomatic|diplomasi|war|conflict|konflik|perang|peace|security|nations|nato|asean|united nations)\b/i }
-            ];
-            const section = document.getElementById('news-category');
-            const status = document.getElementById('news-status');
-            const list = document.getElementById('news-list');
-            const filter = document.getElementById('news-filter');
-            const refresh = document.getElementById('news-refresh');
-            const dateFormatter = new Intl.DateTimeFormat('en-GB', {
-                timeZone: 'Asia/Kuala_Lumpur', day: '2-digit', month: '2-digit', year: 'numeric',
-                hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
-            });
-            let articles = [];
-            let lastLoaded = 0;
-            let loading = false;
-            let loadMessage = '';
-            let refreshAfter = 900000;
-
-            function renderNews() {
-                const now = Date.now();
-                articles = articles.filter(article => article.time <= now && article.time > now - 86400000);
-                const visible = articles.filter(article => filter.value === 'all' || article.topics.some(topic => topic.id === filter.value));
-                list.replaceChildren();
-                visible.forEach(article => {
-                    const link = document.createElement('a');
-                    link.className = 'news-card';
-                    link.href = article.url;
-                    link.target = '_blank';
-                    link.rel = 'noopener noreferrer';
-                    const meta = document.createElement('span');
-                    meta.className = 'news-card-meta';
-                    const source = document.createElement('span');
-                    source.textContent = article.source;
-                    const topic = document.createElement('span');
-                    topic.textContent = article.topics[0]?.label || 'Umum';
-                    meta.append(source, topic);
-                    const title = document.createElement('strong');
-                    title.textContent = article.title;
-                    const time = document.createElement('small');
-                    time.textContent = `${dateFormatter.format(article.time).replaceAll('/', '-').replace(',', '')} MYT · melalui Google News ↗`;
-                    link.append(meta, title, time);
-                    list.appendChild(link);
-                });
-                status.textContent = `${loadMessage} ${visible.length} berita dipaparkan${filter.value === 'all' ? '' : ' untuk topik ini'}.`.trim();
-            }
-
-            async function fetchNewsFeed(feed) {
-                const google = new URL('https://news.google.com/rss/search');
-                google.searchParams.set('q', `when:24h site:${feed.domain}`);
-                google.searchParams.set('hl', feed.language);
-                google.searchParams.set('gl', feed.locale.split(':')[0]);
-                google.searchParams.set('ceid', feed.locale);
-                const api = new URL('https://api.rss2json.com/v1/api.json');
-                api.searchParams.set('rss_url', google.href);
-                const controller = new AbortController();
-                const timeout = setTimeout(() => controller.abort(), 12000);
-                try {
-                    const response = await fetch(api, { signal: controller.signal, referrerPolicy: 'no-referrer' });
-                    if(!response.ok) throw new Error(`HTTP ${response.status}`);
-                    const result = await response.json();
-                    if(result.status !== 'ok' || !Array.isArray(result.items)) throw new Error(result.message || 'Format suapan tidak sah');
-                    return result.items.flatMap(item => {
-                        if(typeof item.title !== 'string' || !feed.suffix.test(item.title) || typeof item.link !== 'string' || typeof item.pubDate !== 'string') return [];
-                        const rawDate = item.pubDate.trim();
-                        const timestamp = Date.parse(/^\d{4}-\d\d-\d\d \d\d:\d\d:\d\d$/.test(rawDate) ? `${rawDate.replace(' ', 'T')}Z` : rawDate);
-                        let url;
-                        try { url = new URL(item.link); } catch(error) { return []; }
-                        if(!Number.isFinite(timestamp) || url.protocol !== 'https:' || url.hostname !== 'news.google.com' || !url.pathname.startsWith('/rss/articles/')) return [];
-                        const title = item.title.replace(feed.suffix, '').trim();
-                        if(!title) return [];
-                        const source = / - Awani International$/i.test(item.title) ? 'Awani International' : feed.name;
-                        return [{ title, url: url.href, time: timestamp, source, topics: topics.filter(topic => topic.match.test(title)) }];
-                    });
-                } finally {
-                    clearTimeout(timeout);
-                }
-            }
-
-            async function loadNews() {
-                if(loading) return;
-                loading = true;
-                refresh.disabled = true;
-                status.textContent = 'Memuatkan berita terkini...';
-                const results = await Promise.allSettled(feeds.map(fetchNewsFeed));
-                const failed = results.flatMap((result, index) => {
-                    if(result.status === 'fulfilled') return [];
-                    console.warn(`Gagal memuatkan berita ${feeds[index].name}:`, result.reason);
-                    return [feeds[index].name];
-                });
-                const seen = new Set();
-                articles = results.flatMap(result => result.status === 'fulfilled' ? result.value : [])
-                    .sort((a, b) => b.time - a.time)
-                    .filter(article => {
-                        const key = `${article.source}:${article.title.toLocaleLowerCase()}`;
-                        if(seen.has(key)) return false;
-                        seen.add(key);
-                        return true;
-                    });
-                const now = Date.now();
-                articles = articles.filter(article => article.time <= now && article.time > now - 86400000).slice(0, 40);
-                lastLoaded = now;
-                refreshAfter = failed.length ? 120000 : 900000;
-                loadMessage = failed.length
-                    ? `Tidak dapat memuatkan: ${failed.join(', ')}. Akan cuba lagi secara automatik.`
-                    : `Dikemas kini ${dateFormatter.format(now).replaceAll('/', '-').replace(',', '')} MYT; suapan mungkin dicache.`;
-                renderNews();
-                refresh.disabled = false;
-                loading = false;
-            }
-
-            section.addEventListener('toggle', () => {
-                if(section.open && (!lastLoaded || Date.now() - lastLoaded >= refreshAfter)) loadNews();
-            });
-            filter.addEventListener('change', renderNews);
-            refresh.addEventListener('click', loadNews);
-            setInterval(() => {
-                if(section.open && !document.hidden && Date.now() - lastLoaded >= refreshAfter) loadNews();
-            }, 60000);
-        })();
-    </script>
     <script>
         const starCanvas = document.getElementById('starfield-canvas');
         const particleCanvas = document.getElementById('particle-canvas');
@@ -2301,6 +3274,7 @@
         let chartRateRequestId = 0;
         let chartDisplayCurrency = 'SGD';
         let editingFlightId = null;
+        let flightDirectionDialogTrigger = null;
         const flightColors = ['#6366f1', '#f59e0b', '#10b981', '#ef4444', '#06b6d4', '#a855f7', '#84cc16', '#ec4899', '#f97316', '#14b8a6'];
         const flightAirports = {
             SIN: 'Singapore Changi International Airport',
@@ -2312,11 +3286,13 @@
             SYD: 'Sydney Airport'
         };
         const airlineBrands = [
-            { name: 'Singapore Airlines', code: 'SQ', match: /singapore airlines|(^|\W)(sia|sq)(\W|$)/i, logo: './assets/airlines/singapore-airlines.svg', color: '#0b1f49' },
-            { name: 'Qantas', code: 'QF', match: /qantas|(^|\W)qf(\W|$)/i, logo: './assets/airlines/qantas.svg', color: '#c8102e' },
-            { name: 'Malaysia Airlines', code: 'MH', match: /malaysia airlines?|(^|\W)mh(\W|$)/i, logo: './assets/airlines/malaysia-airlines.svg', color: '#003478' },
-            { name: 'Air New Zealand', code: 'NZ', match: /air new zealand|(^|\W)nz(\W|$)/i, logo: './assets/airlines/air-new-zealand.svg', color: '#111827' },
-            { name: 'Virgin Australia', code: 'VA', match: /virgin australia|(^|\W)va(\W|$)/i, logo: './assets/airlines/virgin-australia.svg', color: '#7e225b' }
+            { name: 'Singapore Airlines', code: 'SQ', match: /singapore airlines|(^|\W)(sia|sq)(\W|$)/i, logo: './assets/airlines/singapore-airlines-mark.svg', color: '#0b1f49' },
+            { name: 'Qantas', code: 'QF', match: /qantas|(^|\W)qf(\W|$)/i, logo: './assets/airlines/qantas-mark.svg', color: '#c8102e' },
+            { name: 'Malaysia Airlines', code: 'MH', match: /malaysia airlines?|(^|\W)mh(\W|$)/i, logo: './assets/airlines/malaysia-airlines.svg', logoClass: 'airline-logo-crop-right', color: '#003478' },
+            { name: 'Air Asia', code: 'AK', match: /air\s*asia|(^|\W)ak(\W|$)/i, logo: './assets/airlines/airasia.svg', color: '#ff0000' },
+            { name: 'China Southern Airlines', code: 'CZ', match: /china southern airlines?|(^|\W)cz(\W|$)/i, logo: './assets/airlines/china-southern-airlines.svg', color: '#008bcb' },
+            { name: 'Air New Zealand', code: 'NZ', match: /air new zealand|(^|\W)nz(\W|$)/i, logo: './assets/airlines/air-new-zealand.svg', logoClass: 'airline-logo-crop-right', color: '#111827' },
+            { name: 'Virgin Australia', code: 'VA', match: /virgin australia|(^|\W)va(\W|$)/i, logo: './assets/airlines/virgin-australia-mark.svg', color: '#c7204a' }
         ];
         const aircraftChoices = [
             ['Airbus A380-800', 'Airbus A380-800'],
@@ -2329,6 +3305,12 @@
         ];
         const flightOptionStorageKey = 'flight-option-catalog-v1';
         const flightOptionCatalogDefaults = { airlines: [], currencies: [], airports: [], aircraft: [] };
+        const flightOptionManagerCategories = [
+            ['airlines', 'Syarikat penerbangan'],
+            ['currencies', 'Mata wang'],
+            ['airports', 'Lapangan terbang'],
+            ['aircraft', 'Pesawat']
+        ];
         const currencyLabels = { SGD: 'Dolar Singapura', MYR: 'Ringgit Malaysia', NZD: 'Dolar New Zealand' };
         const flightChoiceSelects = {
             airline: ['fl-airline'],
@@ -2354,6 +3336,12 @@
             if(!iso) return '-';
             const [y, m, d] = iso.split('-');
             return `${String(d).padStart(2, '0')}-${String(m).padStart(2, '0')}-${y}`;
+        }
+
+        function fmtChartDate(iso) {
+            if(!iso) return '-';
+            const [year, month, day] = iso.split('-');
+            return `${Number(day)}/${Number(month)}/${year.slice(-2)}`;
         }
 
         function fmtDateTime(value) {
@@ -2446,41 +3434,106 @@
 
         function createDirectionSummary(row, direction) {
             const details = getFlightDetails(row);
-            const fields = flightDirections[direction];
+            const transit = details[`${direction}Transit`];
+            const button = document.createElement('button');
+            const directionLabel = direction === 'outbound' ? 'pergi' : 'balik';
+            button.type = 'button';
+            button.className = 'flight-direction-trigger';
+            button.setAttribute('aria-haspopup', 'dialog');
+            button.setAttribute('aria-label', `Buka butiran perjalanan ${directionLabel}${transit ? ` melalui ${formatAirport(transit)}` : ' tanpa transit'}`);
+            const icon = document.createElement('span');
+            icon.className = 'flight-direction-trigger-icon';
+            icon.setAttribute('aria-hidden', 'true');
+            icon.textContent = '✈';
+            const copy = document.createElement('span');
+            copy.className = 'flight-direction-trigger-copy';
+            const status = document.createElement('strong');
+            status.textContent = transit ? `Transit · ${airportShortLabel(transit)}` : 'Langsung';
+            const action = document.createElement('small');
+            action.textContent = 'Lihat butiran';
+            copy.append(status, action);
+            const arrow = document.createElement('span');
+            arrow.className = 'flight-direction-trigger-arrow';
+            arrow.setAttribute('aria-hidden', 'true');
+            arrow.textContent = '↗';
+            button.append(icon, copy, arrow);
+            button.addEventListener('click', () => showFlightDirectionDetails(row, direction, button));
+            return button;
+        }
+
+        function showFlightDirectionDetails(row, direction, trigger) {
+            const details = getFlightDetails(row);
             const outbound = direction === 'outbound';
             const start = outbound ? row.origin : row.destination;
             const end = outbound ? row.destination : row.origin;
             const transit = details[`${direction}Transit`];
-            const container = document.createElement('div');
-            container.className = 'space-y-1';
+            const dialog = document.getElementById('flight-direction-dialog');
+            const content = document.getElementById('flight-direction-dialog-content');
+            const directionLabel = outbound ? 'Pergi' : 'Balik';
+            document.getElementById('flight-direction-dialog-title').textContent = `Butiran perjalanan ${directionLabel.toLowerCase()}`;
+            content.replaceChildren();
 
-            const via = document.createElement('p');
-            via.textContent = transit
-                ? `Transit: ${formatAirport(transit)} · Layover: ${fmtLayover(details[`${direction}LayoverMinutes`])}`
-                : 'Transit: Tiada (langsung)';
-            container.appendChild(via);
+            const route = document.createElement('p');
+            route.className = 'flight-direction-route';
+            route.textContent = transit
+                ? `${airportShortLabel(start)} → ${airportShortLabel(transit)} → ${airportShortLabel(end)}`
+                : `${airportShortLabel(start)} → ${airportShortLabel(end)}`;
+            content.appendChild(route);
 
-            fields.aircraft.forEach((aircraftId, index) => {
-                const model = details[`${direction}Aircraft${index + 1}`];
-                if(index === 1 && !transit) return;
-                const from = index === 0 ? start : transit;
-                const to = index === 0 && transit ? transit : end;
-                const aircraft = document.createElement('p');
-                const route = document.createElement('span');
-                route.className = 'text-slate-500';
-                route.textContent = `${formatAirport(from)} → ${formatAirport(to)}: `;
-                aircraft.appendChild(route);
-                if(model) aircraft.appendChild(createAircraftDisplay(model));
-                else {
-                    const missing = document.createElement('span');
-                    missing.className = 'text-slate-400';
-                    missing.textContent = 'Pesawat belum diisi';
-                    aircraft.appendChild(missing);
-                }
-                container.appendChild(aircraft);
+            const transitNote = document.createElement('p');
+            transitNote.className = 'flight-direction-transit-note';
+            transitNote.textContent = transit
+                ? `Transit di ${formatAirport(transit)} · Layover: ${details[`${direction}LayoverMinutes`] === null ? 'Belum diisi' : fmtLayover(details[`${direction}LayoverMinutes`])}`
+                : 'Penerbangan terus · tiada transit';
+            content.appendChild(transitNote);
+
+            const segments = transit
+                ? [
+                    { from: start, to: transit, model: details[`${direction}Aircraft1`] },
+                    { from: transit, to: end, model: details[`${direction}Aircraft2`] }
+                ]
+                : [{ from: start, to: end, model: details[`${direction}Aircraft1`] }];
+            const list = document.createElement('div');
+            list.className = 'flight-direction-legs';
+            segments.forEach((segment, index) => {
+                const leg = document.createElement('section');
+                leg.className = 'flight-direction-leg';
+                const heading = document.createElement('span');
+                heading.className = 'flight-direction-leg-number';
+                heading.textContent = `0${index + 1}`;
+                const routeText = document.createElement('strong');
+                routeText.className = 'flight-direction-leg-route';
+                routeText.textContent = `${formatAirport(segment.from)} → ${formatAirport(segment.to)}`;
+                const aircraft = document.createElement('div');
+                aircraft.className = 'flight-direction-leg-aircraft';
+                const aircraftLabel = document.createElement('span');
+                aircraftLabel.textContent = 'Pesawat';
+                const aircraftValue = segment.model
+                    ? createAircraftDisplay(segment.model)
+                    : document.createElement('span');
+                if(!segment.model) aircraftValue.textContent = 'Belum diisi';
+                leg.append(heading, routeText, aircraftLabel, aircraftValue);
+                list.appendChild(leg);
             });
-            return container;
+            content.appendChild(list);
+
+            flightDirectionDialogTrigger = trigger;
+            dialog.showModal();
         }
+
+        function closeFlightDirectionDetails() {
+            const dialog = document.getElementById('flight-direction-dialog');
+            if(dialog.open) dialog.close();
+        }
+
+        function handleFlightDirectionDialogClick(event) {
+            if(event.target.id === 'flight-direction-dialog') closeFlightDirectionDetails();
+        }
+
+        document.getElementById('flight-direction-dialog').addEventListener('close', () => {
+            if(flightDirectionDialogTrigger?.isConnected) flightDirectionDialogTrigger.focus();
+            flightDirectionDialogTrigger = null;
+        });
 
         function loadFlightOptionCatalog() {
             if(flightOptionCatalog) return flightOptionCatalog;
@@ -2508,6 +3561,7 @@
         function insertFlightOption(select, value, label) {
             if([...select.options].some(option => flightOptionKey(option.value, 'currencies') === flightOptionKey(value, 'currencies'))) return;
             const option = new Option(label, value);
+            option.dataset.customFlightOption = 'true';
             const otherOption = [...select.options].find(existing => existing.value === '__other__');
             select.add(option, otherOption || null);
         }
@@ -2545,7 +3599,9 @@
             const ids = category === 'airlines' ? flightChoiceSelects.airline
                 : category === 'currencies' ? flightChoiceSelects.currency
                     : flightChoiceSelects.airport;
-            return ids.some(id => [...document.getElementById(id).options].some(option => option.value === value));
+            return ids.some(id => [...document.getElementById(id).options].some(option =>
+                option.value === value && option.dataset.customFlightOption !== 'true'
+            ));
         }
 
         function rememberFlightOption(category, rawValue) {
@@ -2588,13 +3644,17 @@
             if(rememberFlightOption(category, input.value)) {
                 populateFlightChoiceOptions();
                 if(category === 'currencies') refreshChartCurrencyOptions();
+                renderFlightOptionManager();
             }
         }
 
         function rememberAircraftChoice(id) {
             if(document.getElementById(`fl-${id}`).value !== '__other__') return;
             const input = document.getElementById(`fl-${id}-other`);
-            if(rememberFlightOption('aircraft', input.value)) populateAircraftOptions();
+            if(rememberFlightOption('aircraft', input.value)) {
+                populateAircraftOptions();
+                renderFlightOptionManager();
+            }
         }
 
         function rememberCustomFlightOptions() {
@@ -2602,15 +3662,155 @@
             flightDirections.outbound.aircraft.concat(flightDirections.inbound.aircraft).forEach(rememberAircraftChoice);
             populateFlightChoiceOptions();
             populateAircraftOptions();
+            renderFlightOptionManager();
         }
 
-        function rememberFlightRowOptions(row) {
-            rememberFlightOption('airlines', row.airline);
-            rememberFlightOption('currencies', row.currency);
-            ['origin', 'destination'].forEach(field => rememberFlightOption('airports', row[field]));
-            const details = getFlightDetails(row);
-            [details.outboundTransit, details.inboundTransit, details.outboundAircraft1, details.outboundAircraft2, details.inboundAircraft1, details.inboundAircraft2]
-                .forEach((value, index) => rememberFlightOption(index < 2 ? 'airports' : 'aircraft', value));
+        function getFlightOptionSelects(category) {
+            if(category === 'airlines') return [{ id: 'fl-airline', type: 'airline' }];
+            if(category === 'currencies') return [{ id: 'fl-currency', type: 'currency' }];
+            if(category === 'airports') {
+                return [
+                    { id: 'fl-origin', type: 'origin' },
+                    { id: 'fl-destination', type: 'destination' },
+                    { id: 'fl-transit', type: 'transit' },
+                    { id: 'fl-transit-return', type: 'transit-return' }
+                ];
+            }
+            return flightDirections.outbound.aircraft.concat(flightDirections.inbound.aircraft)
+                .map(id => ({ id: `fl-${id}`, type: id, aircraft: true }));
+        }
+
+        function renderFlightOptionManager() {
+            const container = document.getElementById('flight-option-manager-list');
+            if(!container) return;
+            const catalog = loadFlightOptionCatalog();
+            container.replaceChildren();
+            const optionCount = flightOptionManagerCategories.reduce((total, [category]) => total + catalog[category].length, 0);
+            if(!optionCount) {
+                const empty = document.createElement('p');
+                empty.className = 'text-xs text-slate-400';
+                empty.textContent = 'Belum ada pilihan tersuai yang disimpan.';
+                container.appendChild(empty);
+                return;
+            }
+            flightOptionManagerCategories.forEach(([category, label]) => {
+                if(!catalog[category].length) return;
+                const section = document.createElement('section');
+                section.className = 'space-y-2';
+                const heading = document.createElement('h5');
+                heading.className = 'text-xs font-bold uppercase tracking-wider text-amber-200';
+                heading.textContent = label;
+                section.appendChild(heading);
+                catalog[category].forEach(value => {
+                    const item = document.createElement('div');
+                    item.className = 'flight-option-item flex flex-wrap items-center justify-between gap-2 p-2';
+                    const name = document.createElement('span');
+                    name.className = 'min-w-0 flex-1 break-words text-xs text-slate-200';
+                    name.textContent = value;
+                    const actions = document.createElement('div');
+                    actions.className = 'flex gap-2';
+                    const edit = document.createElement('button');
+                    edit.type = 'button';
+                    edit.className = 'rounded-md bg-amber-200/15 px-2.5 py-1 text-xs font-semibold text-amber-200 hover:bg-amber-200/25';
+                    edit.textContent = 'Edit';
+                    edit.addEventListener('click', () => editSavedFlightOption(category, value));
+                    const remove = document.createElement('button');
+                    remove.type = 'button';
+                    remove.className = 'rounded-md bg-rose-300/15 px-2.5 py-1 text-xs font-semibold text-rose-200 hover:bg-rose-300/25';
+                    remove.textContent = 'Padam';
+                    remove.addEventListener('click', () => deleteSavedFlightOption(category, value));
+                    actions.append(edit, remove);
+                    item.append(name, actions);
+                    section.appendChild(item);
+                });
+                container.appendChild(section);
+            });
+        }
+
+        function editSavedFlightOption(category, oldValue) {
+            const proposed = window.prompt('Masukkan nama pilihan baharu:', oldValue);
+            if(proposed === null) return;
+            const catalog = loadFlightOptionCatalog();
+            const value = category === 'currencies' ? String(proposed).trim().toUpperCase() : String(proposed).trim();
+            const oldIndex = catalog[category].indexOf(oldValue);
+            if(oldIndex < 0 || !value || value === '__other__') {
+                showToast('Nilai pilihan tidak boleh kosong atau menggunakan nilai terpelihara.', 'error');
+                return;
+            }
+            if(value.length > (category === 'airlines' ? 60 : category === 'currencies' ? 8 : 80) ||
+                /[\u0000-\u001f]/.test(value)) {
+                showToast('Nilai pilihan terlalu panjang atau mengandungi aksara yang tidak dibenarkan.', 'error');
+                return;
+            }
+            if(category === 'currencies' && !/^[A-Z]{3,8}$/.test(value)) {
+                showToast('Kod mata wang perlu mengandungi 3 hingga 8 huruf.', 'error');
+                return;
+            }
+            const key = flightOptionKey(value, category);
+            if(flightOptionKey(value, category) === flightOptionKey(oldValue, category)) return;
+            if(flightOptionIsBuiltIn(category, value) ||
+                catalog[category].some((existing, index) => index !== oldIndex && flightOptionKey(existing, category) === key)) {
+                showToast('Pilihan baharu sudah wujud.', 'error');
+                return;
+            }
+            catalog[category][oldIndex] = value;
+            try {
+                localStorage.setItem(flightOptionStorageKey, JSON.stringify(catalog));
+            } catch(error) {
+                catalog[category][oldIndex] = oldValue;
+                console.error('Pilihan tersuai tidak dapat dikemas kini.', error);
+                showToast('Pilihan tidak dapat dikemas kini dalam storan pelayar.', 'error');
+                return;
+            }
+            getFlightOptionSelects(category).forEach(({ id }) => {
+                const select = document.getElementById(id);
+                [...select.options].forEach(option => {
+                    if(option.dataset.customFlightOption !== 'true' || option.value !== oldValue) return;
+                    option.value = value;
+                    option.textContent = category === 'currencies'
+                        ? `${value}${currencyLabels[value] ? ` — ${currencyLabels[value]}` : ''}`
+                        : value;
+                });
+            });
+            if(category === 'airlines') {
+                updateAirlinePreview();
+                updateFlightSegments();
+            }
+            if(category === 'airports') updateFlightSegments();
+            if(category === 'currencies') refreshChartCurrencyOptions();
+            renderFlightOptionManager();
+            showToast('Pilihan dikemas kini pada pelayar ini sahaja.', 'ok');
+        }
+
+        function deleteSavedFlightOption(category, value) {
+            if(!window.confirm(`Padam pilihan tersuai "${value}" daripada pelayar ini? Rekod harga sedia ada tidak berubah.`)) return;
+            const catalog = loadFlightOptionCatalog();
+            const index = catalog[category].indexOf(value);
+            if(index < 0) return;
+            catalog[category].splice(index, 1);
+            try {
+                localStorage.setItem(flightOptionStorageKey, JSON.stringify(catalog));
+            } catch(error) {
+                catalog[category].splice(index, 0, value);
+                console.error('Pilihan tersuai tidak dapat dipadam.', error);
+                showToast('Pilihan tidak dapat dipadam daripada storan pelayar.', 'error');
+                return;
+            }
+            getFlightOptionSelects(category).forEach(({ id, type, aircraft }) => {
+                const select = document.getElementById(id);
+                const wasSelected = select.value === value;
+                [...select.options].forEach(option => {
+                    if(option.dataset.customFlightOption === 'true' && option.value === value) option.remove();
+                });
+                if(wasSelected) {
+                    if(aircraft) setAircraftChoice(type, value);
+                    else setFlightChoice(type, value);
+                }
+            });
+            if(category === 'airlines' || category === 'airports' || category === 'aircraft') updateFlightSegments();
+            if(category === 'currencies') refreshChartCurrencyOptions();
+            renderFlightOptionManager();
+            showToast('Pilihan dipadam daripada pelayar ini sahaja.', 'ok');
         }
 
         function updateAircraftChoice(id) {
@@ -2655,11 +3855,11 @@
                 layover.classList.toggle('hidden', !via);
                 if(!via) setAircraftChoice(`${direction.id}-aircraft-2`, '');
                 document.getElementById(`fl-${direction.id}-route-label`).textContent =
-                    `${formatAirport(direction.start)} ⇄ ${formatAirport(direction.end)}`;
+                    `${airportShortLabel(direction.start)} ⇄ ${airportShortLabel(direction.end)}`;
                 document.getElementById(`fl-${direction.id}-aircraft-1-label`).textContent =
-                    via ? `Pesawat · ${formatAirport(direction.start)} → ${formatAirport(via)}` : `Pesawat · ${formatAirport(direction.start)} → ${formatAirport(direction.end)}`;
+                    via ? `Pesawat · ${airportShortLabel(direction.start)} → ${airportShortLabel(via)}` : `Pesawat · ${airportShortLabel(direction.start)} → ${airportShortLabel(direction.end)}`;
                 document.getElementById(`fl-${direction.id}-aircraft-2-label`).textContent =
-                    `Pesawat · ${formatAirport(via || direction.start)} → ${formatAirport(direction.end)}`;
+                    `Pesawat · ${airportShortLabel(via || direction.start)} → ${airportShortLabel(direction.end)}`;
             });
             const airline = getFlightChoice('airline');
             const malaysiaRoute = /malaysia airlines?|(^|\W)mh(\W|$)/i.test(airline) &&
@@ -2694,23 +3894,29 @@
             const brand = getAirlineBrand(airline);
             if(!brand) return null;
             const logo = document.createElement('img');
-            logo.className = 'airline-logo';
+            logo.className = 'airline-logo airline-logo-icon';
+            if(brand.logoClass) logo.classList.add(brand.logoClass);
             logo.src = brand.logo;
             logo.alt = `${normalizeAirlineName(airline)} logo`;
-            logo.width = 112;
-            logo.height = 32;
+            logo.width = 40;
+            logo.height = 40;
             logo.loading = 'eager';
             logo.decoding = 'async';
             return logo;
         }
 
-        function createAirlineDisplay(airline, logoOnly = false) {
-            const brand = getAirlineBrand(airline);
+        function createAirlineDisplay(airline) {
             const display = document.createElement('span');
             display.className = 'airline-legend-item';
+            const name = normalizeAirlineName(airline);
+            display.setAttribute('aria-label', name);
             const logo = createAirlineMark(airline);
-            if(logo) display.appendChild(logo);
-            if(!logoOnly || !brand) display.appendChild(document.createTextNode(normalizeAirlineName(airline)));
+            if(logo) {
+                display.title = name;
+                display.appendChild(logo);
+            } else {
+                display.textContent = name;
+            }
             return display;
         }
 
@@ -2819,6 +4025,7 @@
             document.getElementById('nav-breadcrumb').innerText = "Penjejak Harga Tiket";
             populateFlightChoiceOptions();
             populateAircraftOptions();
+            renderFlightOptionManager();
             resetFlightForm();
             const savedTab = restoreSavedTab ? sessionStorage.getItem(TEACHER_FLIGHT_TAB_KEY) : 'chart';
             setFlightTab(['form', 'chart', 'list'].includes(savedTab) ? savedTab : 'chart');
@@ -2829,9 +4036,9 @@
             const { data, error } = await supabaseClient.from('flight_prices').select('*').order('checked_on', { ascending: true }).order('created_at', { ascending: true });
             if(error) { showFlightError(error); flightRows = []; }
             else { showFlightError(null); flightRows = data; }
-            flightRows.forEach(rememberFlightRowOptions);
             populateFlightChoiceOptions();
             populateAircraftOptions();
+            renderFlightOptionManager();
             refreshChartCurrencyOptions();
             refreshFlightLists();
             renderFlightTable();
@@ -3000,12 +4207,11 @@
             }
             [...flightRows].reverse().forEach((r, idx) => {
                 const tr = document.createElement('tr');
-                const airlines = [...new Set(flightRows.map(row => normalizeAirlineName(row.airline)))];
                 const values = [idx + 1, fmtDate(r.checked_on), null, `${formatAirport(r.origin)} ⇄ ${formatAirport(r.destination)}`, fmtDate(r.depart_date), fmtDate(r.return_date), fmtPrice(r), null, null];
                 values.forEach((value, valueIndex) => {
                     const td = document.createElement('td');
                     td.className = 'p-2.5 text-slate-700';
-                    if(valueIndex === 2) td.appendChild(createAirlineDisplay(r.airline, airlines.indexOf(normalizeAirlineName(r.airline))));
+                    if(valueIndex === 2) td.appendChild(createAirlineDisplay(r.airline));
                     else if(valueIndex === 7) td.appendChild(createDirectionSummary(r, 'outbound'));
                     else if(valueIndex === 8) td.appendChild(createDirectionSummary(r, 'inbound'));
                     else td.textContent = value;
@@ -3034,10 +4240,7 @@
             box.innerHTML = '';
             const details = getFlightDetails(row);
             const airlineLine = document.createElement('p');
-            const airlineLabel = document.createElement('span');
-            airlineLabel.className = 'font-semibold text-slate-900';
-            airlineLabel.textContent = 'Syarikat: ';
-            airlineLine.append(airlineLabel, createAirlineDisplay(row.airline));
+            airlineLine.appendChild(createAirlineDisplay(row.airline));
             box.appendChild(airlineLine);
             const lines = [
                 ['Harga', fmtPrice(row)],
@@ -3178,7 +4381,7 @@
             }
             if(!window.Chart) return;
             const seriesByKey = new Map();
-            const arcadeChartColors = ['#a78bfa', '#fbbf24', '#f43f5e', '#34d399', '#38bdf8', '#c084fc', '#fb923c'];
+            const arcadeChartColors = ['#7157d9', '#ef8a35', '#27a486', '#e65f70', '#378bc4', '#b354a8', '#76a638'];
             rows.forEach(row => {
                 const airline = normalizeAirlineName(row.airline);
                 const originKey = airportKey(row.origin);
@@ -3187,7 +4390,7 @@
             });
             const series = [...seriesByKey.values()];
             series.forEach((item, index) => {
-                const entry = createAirlineDisplay(item.airline, true);
+                const entry = createAirlineDisplay(item.airline);
                 const marker = document.createElement('span');
                 marker.style.cssText = `width:.7rem;height:.7rem;flex:none;border-radius:50%;background:${arcadeChartColors[index % arcadeChartColors.length]};`;
                 marker.setAttribute('aria-hidden', 'true');
@@ -3227,8 +4430,8 @@
                 status.textContent = 'Tiada rekod boleh ditukar kerana mata wang asal tidak disokong oleh perkhidmatan kadar tukaran.';
                 return;
             }
-            const textColor = '#e9ddff';
-            const gridColor = 'rgba(196,181,253,.2)';
+            const textColor = '#424963';
+            const gridColor = 'rgba(78,93,123,.16)';
             const origins = [...new Set(series.map(item => airportKey(item.origin)))];
             const dates = [...new Set(rows.map(row => row.checked_on))];
             const dateIndexes = new Map(dates.map((date, index) => [date, index]));
@@ -3241,28 +4444,49 @@
                         : [];
                 }),
                 borderColor: arcadeChartColors[index % arcadeChartColors.length],
-                backgroundColor: arcadeChartColors[index % arcadeChartColors.length],
+                backgroundColor: context => {
+                    const { ctx, chartArea } = context.chart;
+                    const color = arcadeChartColors[index % arcadeChartColors.length];
+                    if(!chartArea) return `${color}33`;
+                    const gradient = ctx.createLinearGradient(0, chartArea.top, 0, chartArea.bottom);
+                    gradient.addColorStop(0, `${color}66`);
+                    gradient.addColorStop(1, `${color}00`);
+                    return gradient;
+                },
+                fill: 'origin',
                 borderDash: origins.indexOf(airportKey(item.origin)) ? [6, 4] : [],
                 spanGaps: true,
-                tension: 0.25,
-                borderWidth: 3,
-                pointRadius: 5,
+                tension: 0.4,
+                cubicInterpolationMode: 'monotone',
+                borderWidth: 3.25,
+                borderCapStyle: 'round',
+                borderJoinStyle: 'round',
+                pointRadius: 4,
                 pointBorderColor: '#f5f2fa',
                 pointBorderWidth: 2,
-                pointHoverRadius: 8
+                pointHitRadius: 14,
+                pointHoverRadius: 9,
+                pointHoverBorderWidth: 3,
+                pointHoverBackgroundColor: arcadeChartColors[index % arcadeChartColors.length],
+                pointHoverBorderColor: '#fff'
             }));
             flightChart = new Chart(canvas, {
                 type: 'line',
-                data: { labels: dates.map(fmtDate), datasets },
+                data: { labels: dates.map(fmtChartDate), datasets },
                 options: {
                     parsing: false,
                     responsive: true,
                     maintainAspectRatio: false,
+                    font: { family: 'Nunito Sans', size: 12 },
                     animation: { duration: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900, easing: 'easeOutQuart' },
-                    interaction: { mode: 'nearest', intersect: true },
+                    interaction: { mode: 'nearest', intersect: false },
+                    hover: { mode: 'nearest', intersect: false, animationDuration: 220 },
                     onClick: (event, elements) => {
-                        if(!elements.length) return;
+                        if(!elements.length || !flightChart) return;
                         const { datasetIndex, index } = elements[0];
+                        const pointElement = flightChart.getDatasetMeta(datasetIndex).data[index];
+                        const pointPosition = pointElement.getCenterPoint();
+                        if(Math.hypot(event.x - pointPosition.x, event.y - pointPosition.y) > 18) return;
                         const point = datasets[datasetIndex].data[index];
                         const row = point && rows[point.rowIndex];
                         if(row) showFlightDetail(row, targetCurrency);
@@ -3271,7 +4495,17 @@
                         legend: { display: false },
                         tooltip: {
                             enabled: true,
+                            backgroundColor: 'rgba(255,255,255,.98)',
+                            borderColor: 'rgba(223,170,113,.75)',
+                            borderWidth: 1,
+                            titleColor: '#303752',
+                            bodyColor: '#46516d',
+                            padding: 12,
+                            cornerRadius: 10,
+                            displayColors: true,
+                            usePointStyle: true,
                             callbacks: {
+                                title: items => items.length ? fmtChartDate(dates[items[0].raw.x]) : '',
                                 label: context => {
                                     const row = rows[context.raw.rowIndex];
                                     if(!row) return context.dataset.label;
@@ -3279,20 +4513,28 @@
                                     const price = convertedPrice === null
                                         ? '—'
                                         : convertedPrice.toLocaleString('ms-MY', { maximumFractionDigits: 2 });
-                                    return `${row.airline} · ${airportShortLabel(row.origin)} → ${airportShortLabel(row.destination)}: ${price}`;
+                                    return `${normalizeAirlineName(row.airline)} · ${airportShortLabel(row.origin)} → ${airportShortLabel(row.destination)}: ${price}`;
                                 }
                             }
                         }
                     },
                     scales: {
-                        x: { ticks: { color: textColor }, grid: { color: gridColor }, title: { display: true, text: 'Tarikh semak harga', color: textColor } },
+                        x: {
+                            offset: true,
+                            ticks: { color: textColor, maxRotation: 0, autoSkip: true, font: { family: 'Nunito Sans', weight: '600' } },
+                            grid: { color: 'rgba(78,93,123,.08)', drawTicks: false },
+                            border: { color: 'rgba(78,93,123,.24)' },
+                            title: { display: true, text: 'Tarikh semak harga', color: textColor, font: { weight: '700' } }
+                        },
                         y: {
                             ticks: {
                                 color: textColor,
-                                callback: value => Number(value).toLocaleString('ms-MY', { maximumFractionDigits: 2 })
+                                callback: value => Number(value).toLocaleString('ms-MY', { maximumFractionDigits: 2 }),
+                                font: { family: 'Nunito Sans', weight: '600' }
                             },
-                            grid: { color: gridColor },
-                            title: { display: true, text: `Harga (${targetCurrency})`, color: textColor }
+                            grid: { color: gridColor, drawTicks: false },
+                            border: { display: false },
+                            title: { display: true, text: `Harga (${targetCurrency})`, color: textColor, font: { weight: '700' } }
                         }
                     }
                 }
