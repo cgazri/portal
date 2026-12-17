@@ -2216,6 +2216,7 @@
                             <select id="fl-airline" required onchange="updateFlightChoice('airline'); updateFlightSegments()" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2.5 touch-target">
                                 <option value="Singapore Airlines (SQ)">Singapore Airlines (SQ)</option>
                                 <option value="Qantas (QF)">Qantas (QF)</option>
+                                <option value="Emirates (EK)">Emirates (EK)</option>
                                 <option value="Malaysia Airlines (MH)">Malaysia Airlines (MH)</option>
                                 <option value="Air Asia (AK)">Air Asia (AK)</option>
                                 <option value="China Southern Airlines (CZ)">China Southern Airlines (CZ)</option>
@@ -3288,11 +3289,12 @@
         const airlineBrands = [
             { name: 'Singapore Airlines', code: 'SQ', match: /singapore airlines|(^|\W)(sia|sq)(\W|$)/i, logo: './assets/airlines/singapore-airlines-mark.svg', color: '#0b1f49' },
             { name: 'Qantas', code: 'QF', match: /qantas|(^|\W)qf(\W|$)/i, logo: './assets/airlines/qantas-mark.svg', color: '#c8102e' },
+            { name: 'Emirates', code: 'EK', match: /emirates|(^|\W)ek(\W|$)/i, logo: './assets/airlines/emirates.svg', color: '#d71920' },
             { name: 'Malaysia Airlines', code: 'MH', match: /malaysia airlines?|(^|\W)mh(\W|$)/i, logo: './assets/airlines/malaysia-airlines.svg', logoClass: 'airline-logo-crop-right', color: '#003478' },
             { name: 'Air Asia', code: 'AK', match: /air\s*asia|(^|\W)ak(\W|$)/i, logo: './assets/airlines/airasia.svg', color: '#ff0000' },
-            { name: 'China Southern Airlines', code: 'CZ', match: /china southern airlines?|(^|\W)cz(\W|$)/i, logo: './assets/airlines/china-southern-airlines.svg', color: '#008bcb' },
+            { name: 'China Southern Airlines', code: 'CZ', match: /china southern airlines?|(^|\W)cz(\W|$)/i, logo: './assets/airlines/china-southern-airlines.svg', color: '#0093d0' },
             { name: 'Air New Zealand', code: 'NZ', match: /air new zealand|(^|\W)nz(\W|$)/i, logo: './assets/airlines/air-new-zealand.svg', logoClass: 'airline-logo-crop-right', color: '#111827' },
-            { name: 'Virgin Australia', code: 'VA', match: /virgin australia|(^|\W)va(\W|$)/i, logo: './assets/airlines/virgin-australia-mark.svg', color: '#c7204a' }
+            { name: 'Virgin Australia', code: 'VA', match: /virgin australia|(^|\W)va(\W|$)/i, logo: './assets/airlines/virgin-australia-mark.svg', color: '#e10a0a' }
         ];
         const aircraftChoices = [
             ['Airbus A380-800', 'Airbus A380-800'],
